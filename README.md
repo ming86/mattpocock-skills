@@ -1,6 +1,6 @@
 # Workflow Skills
 
-A focused collection of 26 agent skills: 19 project workflow skills and 7 independent general-purpose skills covering research, reasoning, decision-making, execution, writing, visual explanation, and skill authoring. The workflow skills help clarify decisions, investigate open questions, preserve long-running state, produce specs and work units, implement bounded changes, and review results.
+A focused collection of 27 agent skills: 19 project workflow skills and 8 independent general-purpose skills covering research, reasoning, decision-making, execution, presentation architecture, writing, visual explanation, and skill authoring. The workflow skills help clarify decisions, investigate open questions, preserve long-running state, produce specs and work units, implement bounded changes, and review results.
 
 This package complements your project's existing governing instructions, review agents, issue tracker, commit policy, and delivery workflow. It ships without a bundled `AGENTS.md`, custom reviewer, worker topology, or mandatory orchestration policy.
 
@@ -141,12 +141,13 @@ Antigravity exposes installed plugin skills via `/<skill-name>` (for example, `/
 - `handoff`: package live coding, research, writing, or other work state for a fresh session or agent
 - `to-questionnaire`: ask another person or domain expert for input they are best placed to provide
 
-### General-purpose skills (7)
+### General-purpose skills (8)
 
-These seven skills ship in the same plugin for convenience, trigger independently from their own descriptions, and stay outside `workflow-guide`:
+These eight skills ship in the same plugin for convenience, trigger independently from their own descriptions, and stay outside `workflow-guide`:
 
 - `decide-under-uncertainty`: structure high-stakes or ambiguous decisions under incomplete information using hard constraints, marginal tradeoffs, second-order effects, value of information, and reversibility
 - `goal-aligned-execution`: keep broad, ambiguous, or multi-step work connected to the overall goal and surrounding structure
+- `presentation-architect`: co-design macro presentation, narrative arc, multi-resolution layering, and cross-modal information architecture for substantive deliverables
 - `cognitive-clarity-editor`: write, revise, or polish text for clarity, readability, structure, and high signal-to-noise calibrated to medium, audience, and stakes
 - `reason-from-first-principles`: reason beneath inherited framing from what is fundamental to the subject
 - `writing-agent-instructions`: write and review reusable agent-facing instructions for effective routing, behavior, context use, and maintenance

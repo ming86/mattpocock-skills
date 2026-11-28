@@ -1,0 +1,7 @@
+interface:
+  display_name: "Presentation Architect"
+  short_description: "Co-design macro presentation, narrative arc, and information architecture"
+  default_prompt: "Use $presentation-architect to design the narrative arc, information layering, and representation strategy for this deliverable."
+
+policy:
+  allow_implicit_invocation: true

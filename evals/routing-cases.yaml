@@ -499,3 +499,10 @@ cases:
       skill: decide-under-uncertainty
       invocation: implicit-ok
     avoid: [workflow-guide, grilling, simplify-by-ablation]
+
+  - id: presentation-architect-macro-structure
+    prompt: "I need to turn 30 architecture audit findings into a review for senior engineers and a VP. Before drafting, help me design the narrative arc, reading layers, and which parts should be tables, diagrams, or appendices."
+    expected:
+      skill: presentation-architect
+      invocation: implicit-ok
+    avoid: [cognitive-clarity-editor, visual-explanation, workflow-guide]
