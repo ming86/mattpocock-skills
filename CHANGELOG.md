@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.48 - 2026-11-28
+
+- Add `presentation-architect`, an independent general-purpose collaborative skill for co-designing macro presentation, narrative arcs, multi-resolution layering, progressive disclosure, and cross-modal information architecture before or while creating substantive deliverables.
+- Update the 27-skill catalog in `README.md`, add a routing case in `evals/routing-cases.yaml`, and synchronize all plugin and marketplace manifests at version `0.2.48`.
+
 ## 0.2.47 - 2026-11-28
 
 - Add a proportional clarification rule to `Output & Collaboration` in `cognitive-clarity-editor`: ask 1–2 brief questions before drafting when missing audience, medium, stakes, or certainty would materially change the outcome, and state assumed defaults in one short line for low-stakes edits.
