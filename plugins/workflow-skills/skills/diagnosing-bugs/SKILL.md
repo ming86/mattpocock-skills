@@ -7,13 +7,9 @@ description: "Diagnose bugs, regressions, intermittent failures, or performance 
 
 Use evidence to narrow bugs that straightforward inspection cannot resolve reliably. Match the depth of the investigation to the uncertainty and consequences instead of forcing every case through the same sequence at the same depth.
 
+Effective debugging applies differential diagnosis and causal isolation: symptom location rarely equals root-cause location, so the fastest path to the true fault is designing the cheapest discriminating observation that eliminates large swaths of the hypothesis space (information gain per probe) rather than guessing and patching near the visible failure. The governing tension is isolating the real mechanism quickly without either shotgun-patching symptoms or over-engineering elaborate reproduction harnesses when a smaller signal already separates the competing explanations.
+
 When exploring the codebase, use `CONTEXT.md`, ADRs, tests, logs, history, and nearby implementation as evidence when they are relevant.
-
-## Foundational Anchor
-
-Effective debugging applies differential diagnosis and causal isolation: symptom location rarely equals root-cause location, so the fastest path to the true fault is designing the cheapest discriminating observation that eliminates large swaths of the hypothesis space (information gain per probe) rather than guessing and patching near the visible failure.
-
-The governing tension is isolating the real mechanism quickly without either shotgun-patching symptoms or over-engineering elaborate reproduction harnesses when a smaller signal already separates the competing explanations.
 
 ## Protect sensitive debugging data
 
