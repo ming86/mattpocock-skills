@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.55 - 2026-11-29
+
+- Detox GPT-6 writing habits repo-wide across workflow skills: replace defensive `evidence` triggers with concrete terms (`observations`, `records`, `signals`, `source support`), eliminate remaining em-dashes (`workflow-guide`, `creating-agent-skills`, `diagnosing-bugs`, `grilling`, `grill-with-docs`, `prototype`), and tighten bureaucratic `merely` / `supporting machinery` / catch-all noun chains into direct engineering English.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.55`.
+
 ## 0.2.54 - 2026-11-29
 
 - Remove the meta-label `## Foundational Anchor` heading from `presentation-architect`, `cognitive-clarity-editor`, `research`, `visual-explanation`, and `diagnosing-bugs`, folding those foundations into natural opening preambles consistent with the other reasoning skills.
