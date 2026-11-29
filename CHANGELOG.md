@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.54 - 2026-11-29
+
+- Remove the meta-label `## Foundational Anchor` heading from `presentation-architect`, `cognitive-clarity-editor`, `research`, `visual-explanation`, and `diagnosing-bugs`, folding those foundations into natural opening preambles consistent with the other reasoning skills.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.54`.
+
 ## 0.2.53 - 2026-11-29
 
 - Add concise Layer 1-2 foundational anchors (domain mechanics, governing tensions, and high-weight conceptual anchors) to `research`, `simplify-by-ablation`, `visual-explanation`, and `diagnosing-bugs`.
