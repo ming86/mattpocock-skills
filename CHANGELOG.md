@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.56 - 2026-11-29
+
+- Refactor long, deeply nested sentences and stacked noun chains across 14 workflow skills (`cognitive-clarity-editor`, `presentation-architect`, `decide-under-uncertainty`, `diagnosing-bugs`, `simplify-by-ablation`, `writing-agent-instructions`, `research`, `grilling`, `grill-with-docs`, `prototype`, `to-spec`, `wayfinder`, `implement`, and `to-tickets`) into direct, breathable senior-engineer prose.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.56`.
+
 ## 0.2.55 - 2026-11-29
 
 - Detox GPT-6 writing habits repo-wide across workflow skills: replace defensive `evidence` triggers with concrete terms (`observations`, `records`, `signals`, `source support`), eliminate remaining em-dashes (`workflow-guide`, `creating-agent-skills`, `diagnosing-bugs`, `grilling`, `grill-with-docs`, `prototype`), and tighten bureaucratic `merely` / `supporting machinery` / catch-all noun chains into direct engineering English.
