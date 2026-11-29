@@ -5,7 +5,9 @@ description: Structure high-stakes or ambiguous decisions under incomplete infor
 
 # Decide Under Uncertainty
 
-Reach a defensible action under incomplete information by focusing on what actually separates the options, rather than filling out a pros-and-cons checklist.
+Sound decisions under incomplete information rest on four foundations from decision theory: asymmetry between expected value and ruinous tail risk (ergodicity), reversibility and real options (preserving flexibility when commitments are expensive to undo), marginal opportunity cost over sunk costs, and value of information (gathering data only when it can flip the action).
+
+The governing tension is acting decisively with partial evidence without locking into an irreversible mistake. Resist the default habit of producing symmetrical pros-and-cons checklists that average away fatal flaws; focus on what actually separates the options.
 
 Scale analysis to reversibility. When a choice is cheap to reverse, pick the leading option with a simple guardrail and learn from feedback. Reserve deep analysis for irreversible moves or ruinous downside.
 

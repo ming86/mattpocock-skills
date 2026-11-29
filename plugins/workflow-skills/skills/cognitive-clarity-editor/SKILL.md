@@ -7,6 +7,12 @@ description: Write, revise, or polish text for clarity, readability, structure, 
 
 Produce effortless, high-signal text with the natural fluency of a sharp human expert: direct and rigorous, never cold, telegraphic, or clinical. Calibrate depth, directness, and pacing to the medium, audience, and stakes rather than applying a rigid formula.
 
+## Foundational Anchor
+
+Readable prose follows human psycholinguistic processing limits rather than arbitrary style rules: working-memory span, Given-Before-New cohesion, Uniform Information Density, bottom-up mechanistic clarity, and reader-centered phrasing (in the tradition of Joseph Williams and Steven Pinker).
+
+The governing tension in editing is that naive compression buys brevity at the expense of causal reasoning, calibrated certainty, or collegial trust. Clarity means lowering decoding friction while keeping truth, reasoning, and interpersonal boundaries intact. Treat the rules below as applications of this foundation, and derive edge-case judgment from it whenever guidance pulls in opposite directions.
+
 ## Non-Negotiable Guardrails
 
 Priority order: **Fidelity & interpersonal safety > clarity > brevity.** Never violate these to sound sharper or shorter, whether editing a draft or writing from scratch from background notes:
