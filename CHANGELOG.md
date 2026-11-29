@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.50 - 2026-11-29
+
+- Add a self-trap and likely-pushback check to `presentation-architect` (`Collaborative Working Style`) so external, cross-team, or high-stakes blueprints flag unintended commitments, ownership creep, over-disclosure, and 2-3 sharp audience questions ahead of time.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.50`.
+
 ## 0.2.49 - 2026-11-29
 
 - Add natural em-dash avoidance to `cognitive-clarity-editor` (phrase and split sentences cleanly rather than using em-dashes as a syntactic crutch or mechanically swapping punctuation) and rephrase `SKILL.md` itself to eliminate em-dash tone contagion.
