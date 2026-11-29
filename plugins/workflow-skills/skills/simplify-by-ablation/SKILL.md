@@ -13,12 +13,12 @@ When the effect can be checked cheaply and directly, prefer a targeted ablation:
 
 For an abstraction, layer, mechanism, guard, document section, process step, supporting work, or other commitment whose contribution is unclear, ask what concrete current requirement, behavior, constraint, or useful property would be lost without it.
 
-Prefer the simpler form when removing or simplifying something causes no material loss. Do not treat fewer components, less code, fewer words, or fewer steps as inherently better. Keep complexity when its removal would lose required behavior, useful structure, a real boundary, necessary control, explanatory clarity, supporting evidence, coordination, or another material benefit.
+Prefer the simpler form when removing or simplifying something causes no real loss. Do not treat fewer components, less code, fewer words, or fewer steps as inherently better. Keep complexity when removing it would sacrifice required behavior, a clear boundary, necessary control, clarity, or real coordination.
 
 Judge contribution in the context of the whole solution. A component can make sense locally yet add more complexity, coupling, or ongoing obligation than its role justifies.
 
-For defensive machinery, judge its contribution against the realistic frequency and consequence of the failure it addresses, how easily the failure can be detected or repaired, and the ongoing complexity of automatic prevention or recovery. Theoretical possibility alone does not establish that added defensive machinery is worthwhile.
+For defensive guards, weigh their value against the realistic frequency and consequence of the failure they address, how easily the failure can be detected or repaired, and the ongoing cost of maintaining automatic prevention or recovery. Theoretical possibility alone does not justify extra guards.
 
-Do not use hypothetical future requirements to justify existing complexity unless there is a concrete current reason that flexibility matters. Apply the same reasoning to supporting machinery such as tests, validation, compatibility mechanisms, configurability, infrastructure, or process when their value is unclear. Judge supporting work by what it is meant to accomplish; the fact that removing it does not immediately change runtime behavior does not by itself make it unnecessary.
+Do not use hypothetical future requirements to justify existing complexity unless there is a concrete current reason that flexibility matters. Apply the same reasoning to supporting layers such as tests, validation, compatibility shims, configurability, infrastructure, or process when their value is unclear. Judge supporting work by what it is meant to accomplish; the fact that removing it does not immediately change runtime behavior does not by itself make it unnecessary.
 
 An ablation pass may justify keeping the existing complexity. Removal is not the goal.

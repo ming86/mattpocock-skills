@@ -14,7 +14,7 @@ This skill provides guidance for creating effective skills.
 
 Skills are modular, self-contained folders that extend Codex's capabilities by providing
 specialized knowledge, workflows, and tools. Think of them as "onboarding guides" for specific
-domains or tasks—they transform Codex from a general-purpose agent into a specialized agent
+domains or tasks. They transform Codex from a general-purpose agent into a specialized agent
 equipped with procedural knowledge that no model can fully possess.
 ### What Skills Provide
 
@@ -92,7 +92,7 @@ Documentation and reference material intended to be loaded as needed into contex
 - **Use cases**: Database schemas, API documentation, domain knowledge, company policies, detailed workflow guides
 - **Benefits**: Keeps SKILL.md lean, loaded only when Codex determines it's needed
 - **Best practice**: If files are large (>10k words), include grep search patterns in SKILL.md
-- **Avoid duplication**: Information should live in either SKILL.md or references files, not both. Prefer references files for detailed information unless it's truly core to the skill—this keeps SKILL.md lean while making information discoverable without hogging the context window. Keep only essential procedural instructions and workflow guidance in SKILL.md; move detailed reference material, schemas, and examples to references files.
+- **Avoid duplication**: Information should live in either SKILL.md or references files, not both. Prefer references files for detailed information unless it's truly core to the skill; this keeps SKILL.md lean while making information discoverable without hogging the context window. Keep only essential procedural instructions and workflow guidance in SKILL.md; move detailed reference material, schemas, and examples to references files.
 ##### Assets (`assets/`)
 
 Files not intended to be loaded into context, but rather used within the output Codex produces.
@@ -297,7 +297,7 @@ Write the YAML frontmatter with `name` and `description`:
   - Include both what the Skill does and specific triggers/contexts for when to use it.
   - Include all "when to use" information here - Not in the body. The body is only loaded after triggering, so "When to Use This Skill" sections in the body are not helpful to Codex.
   - Example description for a `docx` skill: "Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction. Use when Codex needs to work with professional documents (.docx files) for: (1) Creating new documents, (2) Modifying or editing content, (3) Working with tracked changes, (4) Adding comments, or any other document tasks"
-Preserve additional frontmatter fields already established by the target host or repository. In this repository, explicit workflows may use `disable-model-invocation` and `argument-hint`, and skills may use `metadata`. Do not remove established host-specific fields merely to satisfy generic validation, and do not invent additional fields without a concrete need.
+Preserve additional frontmatter fields already established by the target host or repository. In this repository, explicit workflows may use `disable-model-invocation` and `argument-hint`, and skills may use `metadata`. Do not remove established host-specific fields just to satisfy generic validation, and do not invent additional fields without a concrete need.
 ##### Body
 
 Write instructions for using the skill and its bundled resources.

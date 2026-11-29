@@ -7,7 +7,7 @@ description: "Clarify or evolve domain concepts, terminology, entities, relation
 
 Use this skill when the domain model itself is changing or unclear enough to affect the work: terminology, entities, relationships, invariants, or decisions that later work and discussion need to name consistently.
 
-Merely reading an existing glossary for vocabulary is not domain modeling. Follow the project's existing documentation convention rather than assuming every project should have a root `CONTEXT.md` or `docs/adr/` tree.
+Simply reading an existing glossary for vocabulary is not domain modeling. Follow the project's existing documentation convention rather than assuming every project should have a root `CONTEXT.md` or `docs/adr/` tree.
 
 ## Understand the current model
 

@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # To Spec
 
-Turn the current understanding into a spec that later work can find and rely on. Record what is already known or decided rather than starting a second requirements interview. Preserve the status of the source material: a useful idea from the agent is not a requirement merely because the spec records it.
+Turn the current understanding into a spec that later work can find and rely on. Record what is already known or decided rather than starting a second requirements interview. Preserve the status of the source material: a useful idea from the agent does not become a requirement just because the spec records it.
 
 Leave unresolved any question that still affects implementation and is not answered by the current requirements, project context, or user decisions.
 
@@ -40,7 +40,7 @@ If a prototype produced a compact result that captures what the experiment showe
 
 ## Validation (when needed)
 
-Include this section when the current work or existing project practice already provides validation guidance that later work needs to carry forward. State the outcome, behavior, or important assumption to check and the relevant scope. Prefer representative existing paths or checks when they are sufficient. Do not turn an additional check into a new requirement here merely because it could increase confidence; keep such an addition as a proposal or unresolved point until it is accepted into the work.
+Include this section when the current work or existing project practice already provides validation guidance that later work needs to carry forward. State the outcome, behavior, or important assumption to check and the relevant scope. Prefer representative existing paths or checks when they are sufficient. Do not turn an additional check into a new requirement here just because it could increase confidence; keep such an addition as a proposal or unresolved point until it is accepted into the work.
 
 ## Assumptions and Unresolved Points
 

@@ -29,7 +29,7 @@ Keep invocation conditions in material that is available before invocation. Do n
 
 State the behavior the agent should perform in direct terms. Use examples when they clarify the intended shape better than additional explanation.
 
-For ordered work, make the end of a step clear enough that the agent can distinguish done from merely started. Use a concrete completion condition when premature completion would otherwise be plausible. Do not manufacture formal gates for work whose natural stopping point is already obvious.
+For ordered work, make the end of a step clear enough that the agent can distinguish done from started. Use a concrete completion condition when premature completion would otherwise be plausible. Do not manufacture formal gates for work whose natural stopping point is already obvious.
 
 Match specificity to the task. Fragile or highly constrained work may need exact instructions; variable work is better guided by principles, boundaries, and decision criteria that leave room for judgment.
 
@@ -45,7 +45,7 @@ Match the anchor to the kind of skill. Judgment and reasoning skills benefit fro
 
 Avoid maintaining the same behavioral rule independently in several instruction files. Duplication spends extra context, makes the repeated idea appear more important than intended, and makes later changes harder to keep consistent.
 
-When several places need the same guidance, keep one primary source and point to it where practical. Repeat a short term or label only when the repetition helps the agent recognize the same established concept; do not repeat the full meaning merely for emphasis.
+When several places need the same guidance, keep one primary source and point to it where practical. Repeat a short term or label only when the repetition helps the agent recognize the same established concept; do not repeat the full meaning just for emphasis.
 
 ## Calibrate instructions to actual model behavior
 

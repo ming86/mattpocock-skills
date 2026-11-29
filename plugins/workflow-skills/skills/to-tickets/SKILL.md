@@ -18,7 +18,7 @@ Work from the current conversation, current plan, spec, relevant issue, and rele
 
 Inspect the codebase enough to choose meaningful boundaries and dependencies. Use the project's existing domain vocabulary and respect relevant ADRs and repository conventions.
 
-Do not create preparatory refactors merely because they might make later implementation cleaner or safer. An internal refactor that is genuinely necessary to deliver the current outcome can be part of the decomposition. If codebase inspection reveals an additional prerequisite or refactor that would expand the work beyond the current outcome or requirements, surface it as a proposed change rather than silently turning it into a required ticket.
+Do not create preparatory refactors just because they might make later implementation cleaner or safer. An internal refactor that is genuinely necessary to deliver the current outcome can be part of the decomposition. If codebase inspection reveals an additional prerequisite or refactor that would expand the work beyond the current outcome or requirements, surface it as a proposed change rather than silently turning it into a required ticket.
 
 ### 3. Decompose at natural boundaries
 
@@ -27,8 +27,8 @@ Prefer work units that are coherent in terms of behavior, ownership, dependency,
 - deliver a coherent increment of the requested outcome or a necessary part of it;
 - contain enough focused context for a fresh session to understand reliably;
 - state genuine prerequisites rather than incidental ordering preferences;
-- avoid bundling semantically independent work merely because it is adjacent;
-- avoid splitting tightly coupled reasoning merely to make tickets smaller.
+- avoid bundling semantically independent work just because it is adjacent;
+- avoid splitting tightly coupled reasoning just to make tickets smaller.
 
 Tracer-bullet vertical slices are useful for feature work when a narrow end-to-end increment can work independently and gives meaningful progress. Do not force every task through every architectural layer, and do not force vertical slicing onto refactors, migrations, infrastructure changes, or other work whose natural boundary is different.
 

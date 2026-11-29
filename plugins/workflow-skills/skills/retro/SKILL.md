@@ -10,7 +10,7 @@ Review a coding session to find concrete ways the agent's working environment co
 
 ## Review the session
 
-Use the current conversation and its available records by default. If the user names another session, use that session's primary record, such as an available transcript or supplied log. If evidence for the selected session is partial, state the limit and keep the review within what the evidence supports. If no evidence for the selected session is available, say the retrospective cannot be completed from the available records and stop; do not review another session instead. Do not guess at events or create session-history infrastructure.
+Use the current conversation and its available records by default. If the user names another session, use that session's primary record, such as an available transcript or supplied log. If records for the selected session are partial, state the limit and keep the review within what those records show. If no record for the selected session is available, say the retrospective cannot be completed from the available records and stop; do not review another session instead. Do not guess at events or create session-history infrastructure.
 
 Look for session-grounded friction in areas such as:
 
@@ -24,6 +24,6 @@ Consider changes to navigation, available context, tools, instructions, document
 
 ## Present proposals
 
-Every proposal must point to a specific event or error in the session record. Separate what the record shows from an inferred contributing cause and from the proposed change. Describe the likely benefit and meaningful effort or tradeoff, and prioritize candidates by their likely value. Keep the proposal proportionate to the evidence and the project; do not add candidates just to cover every category.
+Every proposal must point to a specific event or error in the session record. Separate what the record shows from an inferred contributing cause and from the proposed change. Describe the likely benefit and meaningful effort or tradeoff, and prioritize candidates by their likely value. Keep the proposal proportionate to the observed friction and the project; do not add candidates just to cover every category.
 
 Return only actionable proposals. If the session provides no clear reason to change the environment, say that no useful improvement surfaced. Do not edit files, create tickets, or turn proposals into requirements as part of this retrospective. Return the proposals and stop; any selected proposal can be handled as separate follow-up work.

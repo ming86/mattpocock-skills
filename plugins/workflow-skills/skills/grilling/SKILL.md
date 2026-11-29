@@ -25,7 +25,7 @@ Focus on unresolved questions whose plausible answers could change the work or u
 8. Reassess after each answer or new finding. Retire questions that no longer affect the work and surface newly exposed questions when they could change or unblock what happens next.
 9. Stop when the remaining uncertainty no longer changes or blocks useful progress. Preserve unresolved points according to the calling workflow rather than forcing closure.
 
-When later contexts need the conclusions or open questions, save a compact summary (conclusions, reasons, status, and source references—not a transcript) in the work's existing location per project conventions, in local working state for provisional detail, or in the simplest work-centered location when no convention exists.
+When later contexts need the conclusions or open questions, save a compact summary (conclusions, reasons, status, and source references, rather than a transcript) in the work's existing location per project conventions, in local working state for provisional detail, or in the simplest work-centered location when no convention exists.
 
 Bring questions about the user's intent, priorities, acceptable behavior, tradeoffs, or direction back to the user when they affect how the work should proceed.
 

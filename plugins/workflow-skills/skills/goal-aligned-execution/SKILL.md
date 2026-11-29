@@ -19,7 +19,7 @@ Before substantial work, establish:
 - important constraints;
 - what would make the result successful.
 
-Ask questions only when missing information would materially affect the work.
+Ask questions only when missing information would change the work.
 
 Keep goal discovery proportional to the task. Do not turn it into a lengthy interview.
 
@@ -37,23 +37,23 @@ For engineering or systems work, distinguish where an effect appears from the co
 
 ## 3. Advance meaningful work
 
-Choose a coherent piece of work that materially advances or clarifies the outcome in the context of the whole task.
+Choose a coherent piece of work that clearly advances or clarifies the outcome in the context of the whole task.
 
-Prefer core or high-leverage work over peripheral refinement when the latter does not materially help the primary outcome. A useful increment may be small or may cross several components; size alone does not determine whether it is the right next step.
+Focus on core, high-leverage work instead of polishing peripheral details that do not move the main outcome. A useful increment may be small or may cross several components; size alone does not determine whether it is the right next step.
 
 Stay within the kind of work the user requested. Do not move from planning or design into implementation, or from one level of work into another, unless the task calls for it.
 
-Avoid unnecessary phases, abstractions, documentation, supporting machinery, or process.
+Avoid unnecessary phases, abstractions, documentation, extra scaffolding, or process.
 
 ## 4. Inspect in context
 
 Inspect what the current work produced and what it reveals about the larger task.
 
-Check the result when doing so answers a material question about whether the work is correct, useful, or ready to build on. Keep checking proportional to the task and the uncertainty being resolved.
+Check the result when doing so answers a real question about whether the work is correct, useful, or ready to build on. Keep checking proportional to the task and the uncertainty being resolved.
 
 Consider:
 
-- whether the work materially advances the intended outcome;
+- whether the work clearly advances the intended outcome;
 - whether attention has drifted into a local detail whose importance is no longer clear;
 - whether an important dependency, assumption, or relationship changed;
 - whether the current understanding of the surrounding structure still holds;
@@ -63,9 +63,9 @@ Consider:
 
 Keep reconnecting the current work to the original goal and the larger structure around it.
 
-Refine the plan, decomposition, ordering, or level of detail as understanding develops. Do not continue optimizing a local branch merely because work has already started there.
+Refine the plan, decomposition, ordering, or level of detail as understanding develops. Stop optimizing a local branch once it stops serving the goal, even if you already invested effort there.
 
-If what changed materially affects the goal, requirements, scope, or direction, surface that change rather than silently choosing a new direction.
+If what changed affects the goal, requirements, scope, or direction, surface that change rather than silently choosing a new direction.
 
 Then continue as needed.
 
@@ -78,4 +78,4 @@ Then continue as needed.
 - Prefer meaningful, outcome-relevant progress over easy or exhaustive leaf work.
 - Preserve the requested level and scope of work.
 - Let new understanding reshape the work instead of defending the initial plan or current branch.
-- Avoid unnecessary complexity, supporting machinery, process, and scope expansion.
+- Avoid unnecessary complexity, extra scaffolding, process, and scope expansion.

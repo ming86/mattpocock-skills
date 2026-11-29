@@ -54,7 +54,7 @@ When designing an interface, ask:
 - Can callers learn fewer methods or concepts?
 - Can the parameters become simpler?
 - Can more related complexity stay behind the interface?
-- Does the current separation serve an independent responsibility, or merely spread one responsibility across files?
+- Does the current separation serve an independent responsibility, or just spread one responsibility across files?
 
 ## Principles
 
@@ -107,10 +107,10 @@ These relationships are reasoning aids, not naming requirements for the codebase
 
 - **Do not measure depth by implementation lines divided by interface lines.** More code is not automatically better. The useful question is whether callers get substantial behavior without learning unnecessary complexity.
 - **Do not reduce "interface" to a language keyword or method list.** The important caller-visible contract can include behavior and constraints that types do not express.
-- **Do not replace ordinary project terms merely to match this skill.** Use `seam` when replaceability is the important distinction; use `boundary`, `API`, `service`, or another existing project term when it communicates the design more clearly.
+- **Do not replace ordinary project terms just to match this skill.** Use `seam` when replaceability is the important distinction; use `boundary`, `API`, `service`, or another existing project term when it communicates the design more clearly.
 
 ## Going deeper
 
 - For **combining shallow modules when dependencies make that useful**, see [DEEPENING.md](DEEPENING.md).
 - For **comparing genuinely different interface designs when the decision warrants it**, see [DESIGN-IT-TWICE.md](DESIGN-IT-TWICE.md).
-- When the broader question is whether an abstraction, layer, mechanism, or other design complexity materially contributes to the current solution, use `simplify-by-ablation`.
+- When the broader question is whether an abstraction, layer, mechanism, or other design complexity actually contributes to the current solution, use `simplify-by-ablation`.
