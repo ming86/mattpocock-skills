@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.51 - 2026-11-29
+
+- Align `cognitive-clarity-editor` with `presentation-architect` by adding ownership/commitment risk flags and likely follow-up pushback questions to `Output & Collaboration`, and soften rigid count ranges (`1-2`, `2-3`, `3-4`) across both skills into proportional phrasing while keeping practical paragraph/message length anchors.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.51`.
+
 ## 0.2.50 - 2026-11-29
 
 - Add a self-trap and likely-pushback check to `presentation-architect` (`Collaborative Working Style`) so external, cross-team, or high-stakes blueprints flag unintended commitments, ownership creep, over-disclosure, and 2-3 sharp audience questions ahead of time.
