@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.53 - 2026-11-29
+
+- Add concise Layer 1-2 foundational anchors (domain mechanics, governing tensions, and high-weight conceptual anchors) to `research`, `simplify-by-ablation`, `visual-explanation`, and `diagnosing-bugs`.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.53`.
+
 ## 0.2.52 - 2026-11-29
 
 - Add foundational anchoring guidance to `writing-agent-instructions` (distinguishing redundant explanation from high-signal domain foundations that scale with model capability) and add a lightweight pointer in `creating-agent-skills` to avoid duplication.
