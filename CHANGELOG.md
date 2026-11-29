@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.52 - 2026-11-29
+
+- Add foundational anchoring guidance to `writing-agent-instructions` (distinguishing redundant explanation from high-signal domain foundations that scale with model capability) and add a lightweight pointer in `creating-agent-skills` to avoid duplication.
+- Add concise Layer 1-2 foundational anchors (domain mechanics, governing tensions, and high-weight conceptual anchors) to `presentation-architect`, `cognitive-clarity-editor`, `reason-from-first-principles`, and `decide-under-uncertainty`.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.52`.
+
 ## 0.2.51 - 2026-11-29
 
 - Align `cognitive-clarity-editor` with `presentation-architect` by adding ownership/commitment risk flags and likely follow-up pushback questions to `Output & Collaboration`, and soften rigid count ranges (`1-2`, `2-3`, `3-4`) across both skills into proportional phrasing while keeping practical paragraph/message length anchors.
