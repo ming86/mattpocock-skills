@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.49 - 2026-11-29
+
+- Add natural em-dash avoidance to `cognitive-clarity-editor` (phrase and split sentences cleanly rather than using em-dashes as a syntactic crutch or mechanically swapping punctuation) and rephrase `SKILL.md` itself to eliminate em-dash tone contagion.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.49`.
+
 ## 0.2.48 - 2026-11-28
 
 - Add `presentation-architect`, an independent general-purpose collaborative skill for co-designing macro presentation, narrative arcs, multi-resolution layering, progressive disclosure, and cross-modal information architecture before or while creating substantive deliverables.
