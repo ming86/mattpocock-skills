@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.57 - 2026-11-29
+
+- Add a concrete anchor against decorative intensifiers and adverbial padding on routine actions (e.g., `"precisely copied"` / `「精準刪除」`) to `No Silent Escalation` in `cognitive-clarity-editor`.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.57`.
+
 ## 0.2.56 - 2026-11-29
 
 - Refactor long, deeply nested sentences and stacked noun chains across 14 workflow skills (`cognitive-clarity-editor`, `presentation-architect`, `decide-under-uncertainty`, `diagnosing-bugs`, `simplify-by-ablation`, `writing-agent-instructions`, `research`, `grilling`, `grill-with-docs`, `prototype`, `to-spec`, `wayfinder`, `implement`, and `to-tickets`) into direct, breathable senior-engineer prose.
