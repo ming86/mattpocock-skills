@@ -11,7 +11,7 @@ The governing tension is cutting accidental weight without succumbing to deletio
 
 When the effect can be checked cheaply and directly, prefer a targeted ablation: remove or simplify one candidate and see what, if anything, materially changes. Otherwise, reason through the same counterfactual without manufacturing an experiment.
 
-For an abstraction, layer, mechanism, guard, document section, process step, supporting work, or other commitment whose contribution is unclear, ask what concrete current requirement, behavior, constraint, or useful property would be lost without it.
+When an abstraction, layer, guard, document section, or process step has unclear value, ask what concrete requirement, behavior, boundary, or useful property would break without it.
 
 Prefer the simpler form when removing or simplifying something causes no real loss. Do not treat fewer components, less code, fewer words, or fewer steps as inherently better. Keep complexity when removing it would sacrifice required behavior, a clear boundary, necessary control, clarity, or real coordination.
 

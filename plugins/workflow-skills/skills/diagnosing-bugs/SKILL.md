@@ -7,7 +7,7 @@ description: "Diagnose bugs, regressions, intermittent failures, or performance 
 
 Use direct observations to narrow bugs that straightforward inspection cannot resolve reliably. Match the depth of the investigation to the uncertainty and consequences instead of forcing every case through the same sequence at the same depth.
 
-Effective debugging applies differential diagnosis and causal isolation: symptom location rarely equals root-cause location, so the fastest path to the true fault is designing the cheapest discriminating observation that eliminates large swaths of the hypothesis space (information gain per probe) rather than guessing and patching near the visible failure. The governing tension is isolating the real mechanism quickly without either shotgun-patching symptoms or over-engineering elaborate reproduction harnesses when a smaller signal already separates the competing explanations.
+Effective debugging relies on differential diagnosis and causal isolation. Because symptom location rarely equals root-cause location, design the cheapest discriminating observation that cuts out large swaths of the hypothesis space rather than guessing near the visible failure. The core tension is isolating the real mechanism quickly without shotgun-patching symptoms or over-building reproduction harnesses when a smaller signal already separates the competing explanations.
 
 When exploring the codebase, inspect `CONTEXT.md`, ADRs, tests, logs, history, and nearby implementation as concrete inputs when relevant.
 
@@ -76,4 +76,4 @@ Before considering the task complete, confirm the result at the scope of the rep
 - temporary debug instrumentation and disposable debug files are removed or intentionally retained in an existing location;
 - unresolved uncertainty or validation limits are reported clearly.
 
-For a substantial or multi-session investigation, save compact current diagnostic state (confirmed observations, active or eliminated hypotheses, known root cause, source pointers, and remaining leads, rather than a chronological transcript) in the work's existing location per project conventions, in local working state for provisional detail, or in the simplest work-centered location when no convention exists. Update that state as findings evolve when future work needs the root cause and supporting records.
+For a substantial or multi-session investigation, save a compact diagnostic snapshot (confirmed observations, active or eliminated hypotheses, root cause, source pointers, and remaining leads) rather than a chronological transcript. Put it in the project's existing work location, in local working state for provisional detail, or in the simplest work-centered location if no convention exists, and update it as findings evolve.

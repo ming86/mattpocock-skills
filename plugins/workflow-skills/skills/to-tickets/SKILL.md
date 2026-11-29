@@ -46,7 +46,7 @@ If different ways of splitting the work would change interfaces, scope, sequenci
 
 ### 6. Keep newly discovered additions separate
 
-If decomposition reveals a prerequisite, refactor, validation requirement, supporting step, or other work that is not already part of the source work or existing project requirements, report it separately as a proposed addition. Do not publish it as a required ticket, dependency, or completion criterion until it becomes part of the current work.
+If decomposition uncovers extra work outside the current spec or project requirements (such as a new prerequisite, refactor, or validation step), report it separately as a proposed addition. Do not publish it as a required ticket, dependency, or completion criterion until it becomes part of the current work.
 
 ### 7. Publish the work units
 

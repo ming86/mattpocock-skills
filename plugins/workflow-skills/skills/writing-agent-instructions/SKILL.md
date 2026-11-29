@@ -15,7 +15,7 @@ Place material according to how broadly and how often the agent needs it.
 
 Always-loaded instructions have the highest ongoing cost in context and attention, so keep them for behavior that must remain broadly available. Put branch-specific or task-specific guidance behind a skill, reference, or other conditional path when the agent only needs it in those situations.
 
-Treat the project environment as information too. Do not restate facts the agent can cheaply and reliably read from source, configuration, directory structure, or tool output unless the instruction adds a non-obvious convention, rationale, boundary, or shortcut that materially changes the work, or repeated lookup would itself be materially costly or unreliable.
+Treat the project environment as information too. Do not restate facts the agent can cheaply read from source, config, directory layout, or tool output. Only document them when you add a non-obvious convention, rationale, boundary, or shortcut that changes the work, or when repeated lookup would be costly or unreliable.
 
 ## Make routing text do real work
 
@@ -37,7 +37,7 @@ Match specificity to the task. Fragile or highly constrained work may need exact
 
 Distinguish redundant explanation from foundational anchoring. Redundant explanation teaches a capable model textbook basics it already follows reliably; foundational anchoring uses a compact opening to lock the model into the domain's underlying mechanics, core tension, high-signal conceptual anchors, and target register before listing tactics or guardrails.
 
-Flat lists of surface rules cap stronger models at checklist compliance and leave them guessing when rules collide. Opening with first-principles foundations (how the domain works, which competing goals govern tradeoffs, and what default failure modes to resist) lets stronger models derive edge-case judgment cleanly as capability improves, without turning the skill into a long essay or a bloated catalog of jargon.
+Flat lists of surface rules cap stronger models at checklist compliance and leave them guessing when rules collide. Open instead with concise first-principles foundations: how the domain works, which competing goals govern tradeoffs, and which default failure modes to resist. That lets stronger models derive edge-case judgment cleanly without turning the skill into a long essay or a jargon catalog.
 
 Match the anchor to the kind of skill. Judgment and reasoning skills benefit from a concise foundational anchor (mechanisms, core tension, high-weight domain anchors, and register) followed by high-freedom lenses and targeted guardrails against stubborn model habits. Procedural and local-context skills still belong in concrete coordinates, ordering, and stopping conditions, with a brief upfront rationale so capable models handle unexpected edge cases without breaking hard boundaries.
 

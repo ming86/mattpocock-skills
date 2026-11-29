@@ -21,7 +21,7 @@ The map is a working overview kept outside transient context. It lets a fresh co
 - Which unresolved questions depend on others?
 - What is currently ready to investigate or decide?
 
-Persist the map so it survives context replacement. Reuse the work's existing overview (planning doc, tracker entry, or work document) per project conventions; use a configured local area such as `.local/` for provisional detail that does not belong in shared docs, or the simplest work-centered location when no convention exists.
+Persist the map so it survives context replacement. Reuse the project's existing overview (planning doc, tracker entry, or work document) whenever one exists. Use a configured local area such as `.local/` for provisional detail that does not belong in shared docs, or the simplest work-centered location if no convention exists.
 
 Treat the map as current working state, not an append-only log. Update or remove assumptions and questions that are no longer current as understanding changes. Preserve conclusions, status, short reasons, and useful references rather than discussion transcripts. Tracker-specific metadata and relationships can be useful when available but are not part of the core method.
 

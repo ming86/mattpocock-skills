@@ -16,7 +16,7 @@ Leave unresolved any question that still affects implementation and is not answe
 2. Keep explicit requirements and decisions separate from what the current code, documentation, or other project sources show, from working assumptions, and from unresolved points. Preserve those distinctions so later work can tell what each statement is based on.
 3. Carry forward validation already required by the current work or project practice, keeping shared or end-to-end checks at the level where they apply. Record any newly identified validation or supporting work under `Assumptions and Unresolved Points` as a proposal until accepted into scope.
 4. Write the spec using the structure below, leaving out sections or details that add no useful information. Match detail to the work; spec sections organize requirements and decisions without creating extra supporting work.
-5. Save the spec in the work's existing tracker, shared spec, issue, or design doc per project conventions without creating a parallel copy; use a configured local working-state area for a personal or provisional spec, or the simplest work-centered location when no convention exists.
+5. Save the spec in the project's existing tracker, shared spec, issue, or design doc without creating a parallel copy. For personal or provisional specs, use a configured local working-state area, or the simplest work-centered location if no convention exists.
 
 <spec-template>
 
