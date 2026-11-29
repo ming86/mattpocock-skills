@@ -9,6 +9,12 @@ Make the important mechanism, structure, relationship, or change easier to see.
 
 Choose the smallest representation that makes the key point clear to the intended reader. Visualization does not require graphics: spacing, indentation, arrows, trees, diffs, and compact tables can carry structure directly in text.
 
+## Foundational Anchor
+
+Visual explanations work through external cognition and spatial encoding: offloading structure, hierarchy, causality, and magnitude onto the visual system so working memory stays free for reasoning. Effective visuals apply Gestalt grouping, high data-ink ratio (Edward Tufte), and direct labeling to eliminate split-attention.
+
+The governing tension is choosing a representation rich enough to expose the real mechanism without adding rendering friction or visual clutter that obscures the signal.
+
 ## Match the representation to the subject
 
 Use the form that naturally exposes what matters:

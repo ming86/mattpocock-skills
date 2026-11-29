@@ -5,7 +5,9 @@ description: "Simplify designs, implementations, plans, documents, and procedure
 
 # Simplify by Ablation
 
-Evaluate questionable complexity by asking what materially changes if it is removed or simplified.
+Complexity in software, plans, and documents comes in two forms: essential complexity inherent to the problem, and accidental complexity accumulated from speculative safeguards, historical workarounds, and local optimizations (Fred Brooks). Ablation separates the two through counterfactual causal attribution: checking what concrete behavior, boundary, or property materially changes when a candidate is removed or simplified.
+
+The governing tension is cutting accidental weight without succumbing to deletion bias (treating fewer lines, layers, or steps as inherently better when removal quietly breaks a real invariant or coordination need).
 
 When the effect can be checked cheaply and directly, prefer a targeted ablation: remove or simplify one candidate and see what, if anything, materially changes. Otherwise, reason through the same counterfactual without manufacturing an experiment.
 
