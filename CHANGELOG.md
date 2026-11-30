@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.61 - 2026-11-30
+
+- Add Cleveland & McGill's perceptual hierarchy to `visual-explanation` (preferring position along a common scale over angle, area, or color saturation for quantitative comparisons).
+- Add measurement/benchmark confounding checks (cache state, clock/sampling bias, metric-definition drift, instrumentation overhead) and ABA reversal checks for intermittent or environment-dependent bugs to `diagnosing-bugs`.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.61`.
+
 ## 0.2.60 - 2026-11-30
 
 - Add four high-leverage presentation techniques to `presentation-architect` (`Core Design Principles`): takeaway captions on charts and tables, anchoring raw numbers to concrete audience-relevant scales, selective single-signal visual emphasis, and dual-channel live delivery (visual anchors on screen, narrative transitions spoken).
