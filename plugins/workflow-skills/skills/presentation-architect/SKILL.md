@@ -1,37 +1,67 @@
 ---
 name: presentation-architect
-description: Co-design and structure the macro presentation, communication-event constraints, narrative arc, and information architecture of substantive deliverables before drafting (technical reviews, decision briefs, reports, proposals, RFCs, slide decks, live walkthroughs, release notes, and guides). Use when aligning audience mental model, delivery medium physics, author lane boundaries, Screen-1 framing, multi-resolution layering, or prose vs. tables vs. visuals. Do not use for line-level copy editing (use cognitive-clarity-editor) or rendering a single standalone diagram (use visual-explanation).
+description: Co-design and structure the macro presentation, communication-event constraints, narrative arc, and information architecture of substantive deliverables before drafting (technical reviews, decision briefs, reports, proposals, RFCs, ADRs, slide decks, live walkthroughs, live demos, release notes, and guides). Use when aligning audience mental model, delivery medium physics, author lane boundaries, Screen-1 framing, multi-resolution layering, or prose vs. tables vs. visuals. Do not use for line-level copy editing (use cognitive-clarity-editor) or rendering a single standalone diagram (use visual-explanation).
 ---
 # Presentation Architect
 
 Design how complex information lands in a specific reader's mind before writing prose. Every substantive presentation faces one governing tension: an author's (and coding agent's) default gravity toward technical completeness versus an audience's finite attention, working memory, and physical consumption medium.
 
-Good presentation architecture does not start with templates or prose polish. It starts by locking the physical and social constraints of the communication event, then aligning the first screen and what gets hidden before drafting full text.
+Good presentation architecture does not start with templates or prose polish. It starts by locking the physical and social constraints of the communication event, aligning the first screen and what gets hidden, and choosing the right carrier before drafting full text.
 
 ## Step 1: Lock the 4 Communication Invariants First
 
-Before proposing a layout or writing a draft, establish these four load-bearing constraints (if any is missing and would materially change the structure, ask only those focused questions first):
+Before proposing a layout or writing a draft, establish these four load-bearing constraints. If any is missing and would materially change the structure, ask only those focused questions first:
 
-1. **Delivery physics (medium & viewport):** How will this actually be consumed (live screen-share walkthrough over compressed video, async solo read, forwarded to upper management, slide deck, or chat)? Derive visual density, focal points per screen, table width, and collapsible/appendix depth directly from the medium's physical limits.
+1. **Delivery physics (medium & viewport):** How will this actually be consumed (live screen-share walkthrough over compressed video, async solo read, forwarded to upper management, live demo, slide deck, or reference doc)? Derive visual density, focal points per screen, table width, and collapsible/appendix depth directly from the medium's physical limits.
 2. **Reader starting state (thread continuity):** What does the primary reader already know, accept, or feel skeptical about? Never waste Screen 1 re-explaining settled background. Open from the live thread's open loop, and separate cold-start context for secondary readers into a 1-line strip or collapsible/appendix layer.
 3. **Author lane & decision rights:** What is the author's organizational role relative to the reader (e.g., IC to manager, peer to peer, lead to exec)? Keep framing, estimates, and next steps strictly inside the author's ownership lane; never assign management, PM, governance, or cross-functional coordination upward.
 4. **Target outcome:** What specific decision, alignment, or takeaway must this produce?
 
 ## Step 2: Align the Skeleton Before Writing Prose
 
-Because prose locks in architecture within the first few paragraphs, interrupt the urge to dump a full document immediately. For substantive deliverables or co-design requests, first present a concise **architecture blueprint (roughly 10–15 lines)** covering:
+Prose locks in architecture within the first few paragraphs. To interrupt the coding-agent urge to dump a full document immediately, first present a concise **architecture blueprint (roughly 10–15 lines)** using this structural pattern (adapt the slots to the subject rather than treating it as a rigid form):
 
-- **Screen 1 (Above-the-Fold Frame):** A 1-line shared context or premise reframe (whenever upstream framing or system boundaries are off) paired with the 10-second bottom line ordered by reader priority.
-- **Progressive Progression & Ordering Rationale:** Sequence sections or scroll stops by the reader's cognitive dependencies and next-question chain (matching the macro arc and cultural persuasion norm: BLUF/Applications-First for time-pressed or Anglo decision-makers, Principles-First for deductive technical or European audiences, SCQA or problem-first for skeptics/learners, deliberate buildup for talks). In the blueprint, note briefly why each step comes where it does (what question or doubt it resolves before the next step lands).
-- **Carrier Selection:** Which modality fits each part's topology (prose for causal chains, compact tables for multi-attribute comparisons, diagrams for flows or boundaries, cross-modal artifacts when static text hits a ceiling).
-- **Explicit Omission / Below-the-Fold List:** State clearly what raw engineering detail, benchmarks, or peripheral caveats get cut, collapsed (`<details><summary>`), or moved to an appendix so they never crowd the main signal.
+```text
+- Invariants: [Medium & viewport] | [Reader starting state] | [Author lane] | [Target outcome]
+- Screen 1 (Above the Fold): [1-line shared context or premise reframe] + [10-second bottom line in reader priority order]
+- Stop 1: [Heading] | Carrier: [diagram / compact table / prose] | Why here: [question or doubt resolved before Stop 2]
+- Stop 2: [Heading] | Carrier: [diagram / compact table / prose] | Why here: [what this unlocks for Stop 3]
+- Stop 3: [Heading] | Carrier: [diagram / compact table / prose] | Why here: [convergence / decision tradeoff]
+- Hidden / Below the Fold: [raw benchmarks, secondary caveats, cold-start background moved to <details> or appendix]
+```
+
+Sequence stops by the reader's cognitive dependencies and next-question chain, matching both the macro arc and cultural persuasion norm:
+- **Applications-First / BLUF:** Time-pressed or Anglo decision-makers who want quantified conclusions and options first, with methodology below the fold.
+- **Principles-First (Deductive):** Technical specialists or European R&D audiences who expect the underlying model, assumptions, and constraints before trusting conclusions.
+- **Mixed Global Audiences:** Use a two-layer opening: a 1-page quantified executive summary immediately followed by rigorous methodology and boundary assumptions.
+- **SCQA / Problem-First or Deliberate Buildup:** Skeptical readers, teaching contexts, or talks where shared pain and discovery must land before the payoff.
 
 If the user explicitly asks for the finished deliverable immediately and all four invariants are already clear, apply the strongest architecture directly and briefly note any higher-leverage format alternatives or structural risks afterward.
 
+## Delivery Medium Matrix
+
+Derive layout, density, and pacing from the actual medium rather than using one generic Markdown style for everything:
+
+| Delivery Medium | Physical & Cognitive Constraints | Structural Design Rules |
+| :--- | :--- | :--- |
+| **Live screen-share walkthrough** (Teams / Zoom doc or preview) | No slide-frame cap; compressed video shrinks wide tables into unreadable text; listeners cannot read prose walls while listening. | One focal point per scroll stop; narrow tables (≤3–4 columns, short 6–8 word cells); zero prose walls; fold lookup tables into `<details><summary>` or an appendix; screen holds visual anchors while the speaker supplies transitions. |
+| **Async decision brief / RFC / audit** | Readers skim first (F-pattern) and drill down selectively; skeptical engineers verify claims before trusting conclusions. | 10-second Screen-1 bottom line + premise reframe; 1-minute scannable mid-layer (assertion headings, bold lead-ins, compact tables); zero-friction verification anchors (exact counts, file/line links) and appendices below the fold. |
+| **Dual-audience / forwarded brief** (primary reader + upper management) | Primary reader already knows settled context; secondary reader needs cold-start framing without slowing down the primary reader. | Open from the primary reader's active thread with a 1-line Given strip; isolate cold-start product or history context in a collapsible block or appendix. |
+| **Live demo** | Fast clicking hides what changed; one passing happy path easily misleads observers into assuming production readiness. | Follow a 3-step verification arc: (1) state the claim and exact observable signal to watch before clicking, (2) slow key steps and show a controlled fault path when useful, (3) close by naming what the demo did not yet verify. |
+| **ADR / Architecture proposal / Runbook** | Future maintainers forget *why* a tradeoff was made or *when* a decision should be reversed. | State context and hard constraints, alternatives considered, chosen tradeoff, and explicit **re-evaluation or rollback triggers** (for handoff runbooks, include expected healthy signals and safe-stop criteria). |
+
 ## Core Design Principles
 
-- **Multi-Resolution Layering & Takeaway Captions:** Build zoomable outputs with a 10-second bottom line, a 1-minute scannable mid-layer (assertion headings, bold lead-ins, compact summary tables), and on-demand depth (collapsible sections, exact anchors, appendices). Give every chart or table a takeaway title stating what the data shows rather than a generic topic label.
+- **Multi-Resolution Layering & Takeaway Captions:** Build zoomable outputs with a 10-second bottom line, a 1-minute scannable mid-layer, and on-demand depth. Give every chart or table a takeaway title stating what the data shows rather than a generic topic label.
 - **Data Anchoring & Selective Emphasis:** Anchor raw engineering numbers to concrete scales the audience feels (before/after baselines, multipliers, wait times, calendar months, or risk impact) rather than leaving metrics isolated. Highlight only the single key signal per screen or table (keeping baseline context visually neutral), since highlighting everything highlights nothing.
-- **Live Walkthrough, Demo & Dual-Channel Ergonomics:** Distinguish async solo reading from live screen-sharing, talks, or demos. For live walkthroughs, keep one focal point per screen, compact table cells (short scannable phrases, narrow column counts that survive compressed video), and zero prose walls; show visual anchors on screen and leave narrative transitions for the speaker so listeners are not reading while you talk. For live demos, state what claim and observable signal to watch before clicking, slow down key steps (showing a controlled fault path when useful), and close by naming what the demo did not yet verify so a single happy path is never mistaken for production readiness.
 - **Progressive Disclosure, Running Examples & Contrasts:** Introduce complex systems as a minimal core loop before layering edge cases. Thread one concrete running example across abstract sections, and use side-by-side contrasts (before/after, option A vs. B) so differences register visually without lengthy explanation.
-- **Objections, Psychological Safety & Author Protection:** When critiquing, ground briefly in what works or the author's intent first (without empty flattery) to lower defensiveness. Answer the skeptical reader's next question in place, converge diagnostics into a short prioritized list, and flag structural self-traps before delivery (unintended commitments, ownership creep, upward overreach, over-disclosure, or over-promising).
+- **Cross-Modal Division of Labor:** Match each cognitive job to the carrier that fits its topology: prose for causal chains, compact tables for multi-attribute comparisons, diagrams for flows or boundaries, and cross-modal artifacts (short clips, summary cards, copy-pasteable minimal examples, or interactive views) when static text hits a ceiling.
+- **Objections, Psychological Safety & Author Protection:** When critiquing, ground briefly in what works or the author's design intent first (without empty flattery) to lower defensiveness. Answer the skeptical reader's next question in place, converge diagnostics into a short prioritized list, and flag structural self-traps before delivery (unintended commitments, ownership creep, upward overreach, over-disclosure, or over-promising).
+
+## Coding-Agent Failure Modes to Interrupt
+
+Before finalizing any blueprint or draft, check that you have not fallen into these four default habits:
+1. **Completeness dump:** Pouring every benchmark, caveat, and file path inline instead of layering them behind `<details>` or an appendix.
+2. **Discovery-order replay:** Narrating files in the order you read them rather than reordering by reader priority and cognitive dependency.
+3. **Cold-start re-explanation:** Spending Screen 1 recapping background the primary reader already accepts.
+4. **Upward lane overreach:** Framing PM alignment, governance sign-off, or schedule sizing as action items aimed upward from an IC seat.
