@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.60 - 2026-11-30
+
+- Add four high-leverage presentation techniques to `presentation-architect` (`Core Design Principles`): takeaway captions on charts and tables, anchoring raw numbers to concrete audience-relevant scales, selective single-signal visual emphasis, and dual-channel live delivery (visual anchors on screen, narrative transitions spoken).
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.60`.
+
 ## 0.2.59 - 2026-11-30
 
 - Update `presentation-architect` Step 2 (`Progressive Progression & Ordering Rationale`) so architecture blueprints sequence sections by the reader's cognitive dependencies and next-question chain and briefly explain why each step comes where it does.
