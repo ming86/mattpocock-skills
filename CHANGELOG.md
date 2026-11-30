@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.59 - 2026-11-30
+
+- Update `presentation-architect` Step 2 (`Progressive Progression & Ordering Rationale`) so architecture blueprints sequence sections by the reader's cognitive dependencies and next-question chain and briefly explain why each step comes where it does.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.59`.
+
 ## 0.2.58 - 2026-11-30
 
 - Restructure `presentation-architect` into a two-step workflow: lock the four communication invariants first (delivery physics, reader starting state/thread continuity, author lane/decision rights, target outcome), then align a concise Screen-1 and explicit omission/below-the-fold skeleton before drafting prose, with explicit live screen-share ergonomics.
