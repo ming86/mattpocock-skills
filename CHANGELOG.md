@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.58 - 2026-11-30
+
+- Restructure `presentation-architect` into a two-step workflow: lock the four communication invariants first (delivery physics, reader starting state/thread continuity, author lane/decision rights, target outcome), then align a concise Screen-1 and explicit omission/below-the-fold skeleton before drafting prose, with explicit live screen-share ergonomics.
+- Remove the duplicated `Macro Presentation Strategy` section from `cognitive-clarity-editor` so the two skills have clean orthogonal ownership, broaden `No Silent Escalation` to cover upward organizational role boundaries, and add `Rendered Visual Hygiene` (reserving inline backticks for code identifiers, commands, paths, flags, and exact literals).
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.58`.
+
 ## 0.2.57 - 2026-11-29
 
 - Add a concrete anchor against decorative intensifiers and adverbial padding on routine actions (e.g., `"precisely copied"` / `「精準刪除」`) to `No Silent Escalation` in `cognitive-clarity-editor`.
