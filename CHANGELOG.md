@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.63 - 2026-11-30
+
+- Enrich `presentation-architect` with a concrete Step-2 blueprint pattern, a 5-row Delivery Medium Matrix (live screen-share, async brief/RFC, dual-audience forwarded brief, live demo, ADR/runbook with re-evaluation triggers), mixed-audience cultural persuasion guidance, zero-friction verification anchors, and four explicit coding-agent failure modes to interrupt before drafting.
+- Enrich `cognitive-clarity-editor` with the five workplace semantic boundaries (`Observation`, `Hypothesis`, `Decision`, `Action Item`, `Open Question`), 3-step causal chains over generic severity labels, expanded anti-defensive hygiene (including symmetric double-hedging and strawman disclaimers), cross-cultural warmth vs. explicit acceptance criteria, and Minimum Sufficient Context / SBAR escalation structure.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.63`.
+
 ## 0.2.62 - 2026-11-30
 
 - Add cross-cultural persuasion ordering (Applications-First vs. Principles-First) and a three-step live demo verification arc (preview observable signal, slow key steps with controlled fault paths, and declare unverified boundaries) to `presentation-architect`.
