@@ -31,10 +31,11 @@ Prose locks in architecture within the first few paragraphs. To interrupt the co
 ```
 
 Sequence stops by the reader's cognitive dependencies and next-question chain, matching both the macro arc and cultural persuasion norm:
-- **Applications-First / BLUF:** Time-pressed or Anglo decision-makers who want quantified conclusions and options first, with methodology below the fold.
+- **Applications-First / Result-First (BLUF):** Time-pressed or Anglo decision-makers who want quantified conclusions and options first, with methodology below the fold.
 - **Principles-First (Deductive):** Technical specialists or European R&D audiences who expect the underlying model, assumptions, and constraints before trusting conclusions.
+- **Mechanism-First:** Onboarding or cross-domain audiences who need a minimal system architecture and core interaction loop first before layering edge cases or details.
 - **Mixed Global Audiences:** Use a two-layer opening: a 1-page quantified executive summary immediately followed by rigorous methodology and boundary assumptions.
-- **SCQA / Problem-First or Deliberate Buildup:** Skeptical readers, teaching contexts, or talks where shared pain and discovery must land before the payoff.
+- **SCQA / Problem-First or Deliberate Buildup:** Skeptical readers, peer engineering pain points, or talks where shared friction and discovery must land before the payoff.
 
 If the user explicitly asks for the finished deliverable immediately and all four invariants are already clear, apply the strongest architecture directly and briefly note any higher-leverage format alternatives or structural risks afterward.
 
