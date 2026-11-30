@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.64 - 2026-11-30
+
+- Add `Mechanism-First` as an explicit entry point alongside `Applications-First / Result-First (BLUF)`, `Principles-First`, `Mixed Global Audiences`, and `SCQA / Problem-First` in `presentation-architect` Step 2.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.64`.
+
 ## 0.2.63 - 2026-11-30
 
 - Enrich `presentation-architect` with a concrete Step-2 blueprint pattern, a 5-row Delivery Medium Matrix (live screen-share, async brief/RFC, dual-audience forwarded brief, live demo, ADR/runbook with re-evaluation triggers), mixed-audience cultural persuasion guidance, zero-friction verification anchors, and four explicit coding-agent failure modes to interrupt before drafting.
