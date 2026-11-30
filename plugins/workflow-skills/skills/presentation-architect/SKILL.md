@@ -22,7 +22,7 @@ Before proposing a layout or writing a draft, establish these four load-bearing 
 Because prose locks in architecture within the first few paragraphs, interrupt the urge to dump a full document immediately. For substantive deliverables or co-design requests, first present a concise **architecture blueprint (roughly 10–15 lines)** covering:
 
 - **Screen 1 (Above-the-Fold Frame):** A 1-line shared context or premise reframe (whenever upstream framing or system boundaries are off) paired with the 10-second bottom line ordered by reader priority.
-- **Progressive Progression:** The minimal sequence of sections or scroll stops matched to reader state (BLUF/pyramid for time-pressed decision-makers; SCQA or problem-first discovery when teaching or winning over skeptics; deliberate buildup for talks).
+- **Progressive Progression & Ordering Rationale:** Sequence sections or scroll stops by the reader's cognitive dependencies and next-question chain (matching the macro arc: BLUF/pyramid for decision-makers, SCQA or problem-first for skeptics/learners, deliberate buildup for talks). In the blueprint, note briefly why each step comes where it does (what question or doubt it resolves before the next step lands).
 - **Carrier Selection:** Which modality fits each part's topology (prose for causal chains, compact tables for multi-attribute comparisons, diagrams for flows or boundaries, cross-modal artifacts when static text hits a ceiling).
 - **Explicit Omission / Below-the-Fold List:** State clearly what raw engineering detail, benchmarks, or peripheral caveats get cut, collapsed (`<details><summary>`), or moved to an appendix so they never crowd the main signal.
 
