@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.62 - 2026-11-30
+
+- Add cross-cultural persuasion ordering (Applications-First vs. Principles-First) and a three-step live demo verification arc (preview observable signal, slow key steps with controlled fault paths, and declare unverified boundaries) to `presentation-architect`.
+- Add a guard against courtroom-style forensic framing, repetitive verification tags, and parenthetical micro-caveats on routine facts to `cognitive-clarity-editor`.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.62`.
+
 ## 0.2.61 - 2026-11-30
 
 - Add Cleveland & McGill's perceptual hierarchy to `visual-explanation` (preferring position along a common scale over angle, area, or color saturation for quantitative comparisons).
