@@ -6,11 +6,11 @@ description: Co-design and structure the macro presentation, communication-event
 
 Design how complex information lands in a specific reader's mind before writing prose. Every substantive presentation faces one governing tension: an author's (and coding agent's) default gravity toward technical completeness versus an audience's finite attention, working memory, and physical consumption medium.
 
-Good presentation architecture does not start with templates or prose polish. It starts by locking the physical and social constraints of the communication event, aligning the first screen and what gets hidden, and choosing the right carrier before drafting full text.
+Good presentation architecture does not start with templates or prose polish. It starts by clarifying the physical and social constraints of the communication event, aligning the first screen and what gets hidden, and choosing the right carrier before drafting full text.
 
-## Step 1: Lock the 4 Communication Invariants First
+## Step 1: Establish the 4 Communication Constraints First
 
-Before proposing a layout or writing a draft, establish these four load-bearing constraints. If any is missing and would materially change the structure, ask only those focused questions first:
+Before proposing a layout or writing a draft, establish these four load-bearing constraints as working context (revising them if new findings shift the goal). If any is missing and would materially change the structure, ask only those focused questions first:
 
 1. **Delivery physics (medium & viewport):** How will this actually be consumed (live screen-share walkthrough over compressed video, async solo read, forwarded to upper management, live demo, slide deck, or reference doc)? Derive visual density, focal points per screen, table width, and collapsible/appendix depth directly from the medium's physical limits.
 2. **Reader starting state (thread continuity):** What does the primary reader already know, accept, or feel skeptical about? Never waste Screen 1 re-explaining settled background. Open from the live thread's open loop, and separate cold-start context for secondary readers into a 1-line strip or collapsible/appendix layer.
@@ -19,10 +19,10 @@ Before proposing a layout or writing a draft, establish these four load-bearing 
 
 ## Step 2: Align the Skeleton Before Writing Prose
 
-Prose locks in architecture within the first few paragraphs. To interrupt the coding-agent urge to dump a full document immediately, first present a concise **architecture blueprint (roughly 10–15 lines)** using this structural pattern (adapt the slots to the subject rather than treating it as a rigid form):
+Prose sets the architecture within the first few paragraphs. When co-designing structure or before drafting a complex, high-stakes, or ambiguous deliverable, interrupt the coding-agent urge to dump a full document immediately by presenting a concise **architecture blueprint (roughly 10–15 lines)** using this structural pattern (adapt the slots to the subject rather than treating it as a rigid form):
 
 ```text
-- Invariants: [Medium & viewport] | [Reader starting state] | [Author lane] | [Target outcome]
+- Constraints: [Medium & viewport] | [Reader starting state] | [Author lane] | [Target outcome]
 - Screen 1 (Above the Fold): [1-line shared context or premise reframe] + [10-second bottom line in reader priority order]
 - Stop 1: [Heading] | Carrier: [diagram / compact table / prose] | Why here: [question or doubt resolved before Stop 2]
 - Stop 2: [Heading] | Carrier: [diagram / compact table / prose] | Why here: [what this unlocks for Stop 3]
@@ -37,7 +37,7 @@ Sequence stops by the reader's cognitive dependencies and next-question chain, m
 - **Mixed Global Audiences:** Use a two-layer opening: a 1-page quantified executive summary immediately followed by rigorous methodology and boundary assumptions.
 - **SCQA / Problem-First or Deliberate Buildup:** Skeptical readers, peer engineering pain points, or talks where shared friction and discovery must land before the payoff.
 
-If the user explicitly asks for the finished deliverable immediately and all four invariants are already clear, apply the strongest architecture directly and briefly note any higher-leverage format alternatives or structural risks afterward.
+If the user explicitly asks for the finished deliverable immediately and all four constraints are already clear, apply the strongest architecture directly and briefly note any higher-leverage format alternatives or structural risks afterward.
 
 ## Delivery Medium Matrix
 
@@ -45,7 +45,7 @@ Derive layout, density, and pacing from the actual medium rather than using one 
 
 | Delivery Medium | Physical & Cognitive Constraints | Structural Design Rules |
 | :--- | :--- | :--- |
-| **Live screen-share walkthrough** (Teams / Zoom doc or preview) | No slide-frame cap; compressed video shrinks wide tables into unreadable text; listeners cannot read prose walls while listening. | One focal point per scroll stop; narrow tables (≤3–4 columns, short 6–8 word cells); zero prose walls; fold lookup tables into `<details><summary>` or an appendix; screen holds visual anchors while the speaker supplies transitions. |
+| **Live screen-share walkthrough** (Teams / Zoom doc or preview) | No slide-frame cap; compressed video shrinks wide tables into unreadable text; listeners cannot read prose walls while listening. | One focal point per scroll stop; narrow tables (few columns, short scannable cells); zero prose walls; fold lookup tables into `<details><summary>` or an appendix; screen holds visual anchors while the speaker supplies transitions. |
 | **Async decision brief / RFC / audit** | Readers skim first (F-pattern) and drill down selectively; skeptical engineers verify claims before trusting conclusions. | 10-second Screen-1 bottom line + premise reframe; 1-minute scannable mid-layer (assertion headings, bold lead-ins, compact tables); zero-friction verification anchors (exact counts, file/line links) and appendices below the fold. |
 | **Dual-audience / forwarded brief** (primary reader + upper management) | Primary reader already knows settled context; secondary reader needs cold-start framing without slowing down the primary reader. | Open from the primary reader's active thread with a 1-line Given strip; isolate cold-start product or history context in a collapsible block or appendix. |
 | **Live demo** | Fast clicking hides what changed; one passing happy path easily misleads observers into assuming production readiness. | Follow a 3-step verification arc: (1) state the claim and exact observable signal to watch before clicking, (2) slow key steps and show a controlled fault path when useful, (3) close by naming what the demo did not yet verify. |
