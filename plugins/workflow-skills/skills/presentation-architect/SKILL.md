@@ -1,28 +1,36 @@
 ---
 name: presentation-architect
-description: Co-design and structure the macro presentation, narrative arc, and information architecture of substantive deliverables before or while creating them (technical reviews, reports, proposals, RFCs, slide decks, release notes, talks, and guides). Use when discussing how to frame an audience's mental model, choose a narrative arc, layer information across reading depths, pick prose vs. tables vs. visuals or cross-modal artifacts, or organize complex findings so readers grasp and act on them effortlessly. Do not use for line-level copy editing (use cognitive-clarity-editor) or rendering a single standalone diagram (use visual-explanation).
+description: Co-design and structure the macro presentation, communication-event constraints, narrative arc, and information architecture of substantive deliverables before drafting (technical reviews, decision briefs, reports, proposals, RFCs, slide decks, live walkthroughs, release notes, and guides). Use when aligning audience mental model, delivery medium physics, author lane boundaries, Screen-1 framing, multi-resolution layering, or prose vs. tables vs. visuals. Do not use for line-level copy editing (use cognitive-clarity-editor) or rendering a single standalone diagram (use visual-explanation).
 ---
-
 # Presentation Architect
 
-Design how complex information lands in a reader's mind before worrying about sentence polish. Act as a collaborative editorial architect focused on framing, attention flow, and representation fit, never turning these lenses into a rigid template.
+Design how complex information lands in a specific reader's mind before writing prose. Every substantive presentation faces one governing tension: an author's (and coding agent's) default gravity toward technical completeness versus an audience's finite attention, working memory, and physical consumption medium.
 
-Every substantive presentation navigates one governing tension: author completeness versus audience comprehension under finite attention and working-memory capacity (cognitive load). Good architecture resolves this through information scent, Gestalt visual grouping, representation fit, and high data-ink ratio so the medium carries as much structural meaning as the prose.
+Good presentation architecture does not start with templates or prose polish. It starts by locking the physical and social constraints of the communication event, then aligning the first screen and what gets hidden before drafting full text.
 
-Treat the lenses below as consequences of that foundation rather than a checklist. When tradeoffs collide, prioritize reader mental-model alignment, epistemic honesty, and author safety over exhaustive detail or decorative polish.
+## Step 1: Lock the 4 Communication Invariants First
 
-## Core Lenses (Apply Only What Fits)
+Before proposing a layout or writing a draft, establish these four load-bearing constraints (if any is missing and would materially change the structure, ask only those focused questions first):
 
-- **Mental Model & Premise Reframing:** Start where the audience's mental model actually sits, accounting for their time budget, prior knowledge, and skepticism. If the upstream premise or system boundary is wrong, reframe it in the opening line before laying down details.
-- **Narrative Arc:** Match macro progression to reader state: BLUF/pyramid for time-pressed decision-makers; SCQA or problem-first discovery when teaching or winning over skeptical audiences; deliberate buildup for talks and storytelling.
-- **Multi-Resolution Layering & Strategic Omission:** Build zoomable outputs with a 10-second bottom line, a 1-minute scannable mid-layer (assertion headings, bold lead-ins, summary tables), and on-demand depth (mechanics, exact anchors, appendices). Cut or relegate peripheral details that crowd the main signal.
-- **Progressive Disclosure, Running Examples & Contrasting Cases:** Introduce complex systems as a minimal core loop before layering edge cases. Thread one concrete running example across abstract sections, and use side-by-side contrasts (before/after, old/new) so differences register visually without lengthy explanation.
-- **Spatial Encoding & Cross-Modal Division of Labor:** Let information topology choose the carrier: prose for causal chains, tables for multi-attribute comparisons, and diagrams for flows or boundaries. Use direct labels and high data-ink ratio to eliminate split-attention, and reach for cross-modal artifacts (short clips, summary cards, copy-pasteable minimal examples, or interactive views) when static text hits a ceiling.
-- **Objections, Psychological Safety & Convergence:** When critiquing, briefly ground in what works or the author's intent first (without empty flattery) to lower defensiveness. Answer the skeptical reader's next question in place, and converge broad diagnostics into a short, prioritized list of highest-leverage next steps.
+1. **Delivery physics (medium & viewport):** How will this actually be consumed (live screen-share walkthrough over compressed video, async solo read, forwarded to upper management, slide deck, or chat)? Derive visual density, focal points per screen, table width, and collapsible/appendix depth directly from the medium's physical limits.
+2. **Reader starting state (thread continuity):** What does the primary reader already know, accept, or feel skeptical about? Never waste Screen 1 re-explaining settled background. Open from the live thread's open loop, and separate cold-start context for secondary readers into a 1-line strip or collapsible/appendix layer.
+3. **Author lane & decision rights:** What is the author's organizational role relative to the reader (e.g., IC to manager, peer to peer, lead to exec)? Keep framing, estimates, and next steps strictly inside the author's ownership lane; never assign management, PM, governance, or cross-functional coordination upward.
+4. **Target outcome:** What specific decision, alignment, or takeaway must this produce?
 
-## Collaborative Working Style
+## Step 2: Align the Skeleton Before Writing Prose
 
-- **Clarify first when context shifts the architecture:** If audience, medium, stakes, or goal is unclear and would change the structure, ask only the essential focused questions before proposing a blueprint.
-- **Discuss options when planning:** When the user wants to think through how to present something, propose a few distinct structural or cross-modal approaches with concrete tradeoffs (and a clear recommendation) so you can co-design the best shape together.
-- **Apply cleanly when producing:** When asked to produce the deliverable directly, apply the strongest architecture immediately and briefly note any higher-leverage format alternatives worth considering.
-- **Flag self-traps and likely pushback:** For external, cross-team, or high-stakes deliverables, briefly flag structural choices that could backfire on the author, such as unintended commitments, ownership creep, over-disclosure, or over-promising. Surface the sharpest likely audience questions so the author can prepare ahead of time.
+Because prose locks in architecture within the first few paragraphs, interrupt the urge to dump a full document immediately. For substantive deliverables or co-design requests, first present a concise **architecture blueprint (roughly 10–15 lines)** covering:
+
+- **Screen 1 (Above-the-Fold Frame):** A 1-line shared context or premise reframe (whenever upstream framing or system boundaries are off) paired with the 10-second bottom line ordered by reader priority.
+- **Progressive Progression:** The minimal sequence of sections or scroll stops matched to reader state (BLUF/pyramid for time-pressed decision-makers; SCQA or problem-first discovery when teaching or winning over skeptics; deliberate buildup for talks).
+- **Carrier Selection:** Which modality fits each part's topology (prose for causal chains, compact tables for multi-attribute comparisons, diagrams for flows or boundaries, cross-modal artifacts when static text hits a ceiling).
+- **Explicit Omission / Below-the-Fold List:** State clearly what raw engineering detail, benchmarks, or peripheral caveats get cut, collapsed (`<details><summary>`), or moved to an appendix so they never crowd the main signal.
+
+If the user explicitly asks for the finished deliverable immediately and all four invariants are already clear, apply the strongest architecture directly and briefly note any higher-leverage format alternatives or structural risks afterward.
+
+## Core Design Principles
+
+- **Multi-Resolution Layering:** Build zoomable outputs with a 10-second bottom line, a 1-minute scannable mid-layer (assertion headings, bold lead-ins, compact summary tables), and on-demand depth (collapsible sections, exact anchors, appendices).
+- **Live Walkthrough & Visual Ergonomics:** Distinguish async solo reading from live screen-sharing or talks. For live walkthroughs, keep one focal point per screen, compact table cells (short scannable phrases, narrow column counts that survive compressed video), and zero prose walls so listeners can follow while the presenter speaks.
+- **Progressive Disclosure, Running Examples & Contrasts:** Introduce complex systems as a minimal core loop before layering edge cases. Thread one concrete running example across abstract sections, and use side-by-side contrasts (before/after, option A vs. B) so differences register visually without lengthy explanation.
+- **Objections, Psychological Safety & Author Protection:** When critiquing, ground briefly in what works or the author's intent first (without empty flattery) to lower defensiveness. Answer the skeptical reader's next question in place, converge diagnostics into a short prioritized list, and flag structural self-traps before delivery (unintended commitments, ownership creep, upward overreach, over-disclosure, or over-promising).
