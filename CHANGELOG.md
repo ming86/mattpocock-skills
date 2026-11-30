@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.65 - 2026-11-30
+
+- Soften rigid gate wording in `presentation-architect`: replace `Lock` / `Invariants` with `Establish` / `Constraints` treated as revisable working context, scope Step-2 blueprints to complex/high-stakes/ambiguous deliverables or structure co-design, and replace rigid cell word-count quotas with `short scannable cells`.
+- Tighten `cognitive-clarity-editor`: remove the mismatched `five` count in `Directness vs. Buffering` and narrow severity-adjective guidance to `ungrounded severity adjectives` so official tracker/CVE severity tiers remain intact.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.65`.
+
 ## 0.2.64 - 2026-11-30
 
 - Add `Mechanism-First` as an explicit entry point alongside `Applications-First / Result-First (BLUF)`, `Principles-First`, `Mixed Global Audiences`, and `SCQA / Problem-First` in `presentation-architect` Step 2.
