@@ -56,7 +56,7 @@ Change one important variable at a time when you need to know which change cause
 
 If you deliberately mutate code or a fixture to force a failure, inspect the diff against the original state to confirm the mutation took effect before relying on the failing result.
 
-For performance regressions, capture a before-change signal that can show whether the suspected cause actually explains the regression. Reuse an existing metric, profiler, or representative workflow when it is sufficient; add extra measurement tooling only when the current signal cannot answer the question.
+For performance regressions, capture a before-change signal that can show whether the suspected cause actually explains the regression. Reuse an existing metric, profiler, or representative workflow when it is sufficient; add extra measurement tooling only when the current signal cannot answer the question. Verify that the measurement or benchmark itself is not confounded by warm vs. cold caches, clock or sampling bias, metric-definition drift, or instrumentation overhead before trusting a comparison. For intermittent or environment-dependent bugs, use an ABA reversal check (revert or swap back to confirm the failure returns) when a single fix could be coincidence.
 
 ## 5. Act once the cause is clear enough within the requested work
 

@@ -26,7 +26,7 @@ Use the form that naturally exposes what matters:
 - quantitative comparisons or trends: a chart when it makes the relevant values or pattern easier to see;
 - a dense spatial, interactive, or presentation-oriented concept: a richer diagram or artifact when simpler forms would hide the point.
 
-For quantitative views, label units and scales and make clear whether values come from data, calculations, or an illustrative example.
+For quantitative views, label units and scales and make clear whether values come from data, calculations, or an illustrative example. Follow Cleveland & McGill's perceptual hierarchy: prefer position along a common scale (bar, line, dot, or box plots) over angle, area, or color saturation when accurate quantitative comparison matters.
 
 Use several forms only when each reveals a different part of the explanation. Do not turn a simple question into a diagram collection.
 
