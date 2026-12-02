@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.66 - 2026-12-02
+
+- Add `Epistemic & Maturity Calibration` and a `Maturity inflation` failure-mode check to `presentation-architect` so Screen-1 bottom lines, assertion headings, and takeaway captions keep PoC, spike, or narrow-sample observations framed at their actual maturity rather than upgrading them to `verified`, `proven`, or `production-ready`, and add a peer-to-peer non-condescending stance check.
+- Update `cognitive-clarity-editor` to distinguish rhetorical hedging (cut) from factual scope and maturity bounds (keep), guard against maturity inflation in `No Silent Escalation`, and explicitly guard against self-generated condescending or lecturing phrasing (e.g., `"To be clear"`, `"Simply put"`) whether drafting from scratch or editing.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.66`.
+
 ## 0.2.65 - 2026-11-30
 
 - Soften rigid gate wording in `presentation-architect`: replace `Lock` / `Invariants` with `Establish` / `Constraints` treated as revisable working context, scope Step-2 blueprints to complex/high-stakes/ambiguous deliverables or structure co-design, and replace rigid cell word-count quotas with `short scannable cells`.
