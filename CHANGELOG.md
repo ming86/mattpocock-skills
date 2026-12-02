@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.67 - 2026-12-02
+
+- Extend `presentation-architect` Step 1 (`Reader starting state & stakes`) with situational empathy so architecture blueprints account for the real pressures, risks, incentives, and accountability the reader carries.
+- Add grounded situational empathy to `cognitive-clarity-editor` (`Interpersonal, Cultural & Conversational Safety`), acknowledging known reader constraints, workload, or tough tradeoffs briefly while avoiding generic performative therapeutic platitudes.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.67`.
+
 ## 0.2.66 - 2026-12-02
 
 - Add `Epistemic & Maturity Calibration` and a `Maturity inflation` failure-mode check to `presentation-architect` so Screen-1 bottom lines, assertion headings, and takeaway captions keep PoC, spike, or narrow-sample observations framed at their actual maturity rather than upgrading them to `verified`, `proven`, or `production-ready`, and add a peer-to-peer non-condescending stance check.
