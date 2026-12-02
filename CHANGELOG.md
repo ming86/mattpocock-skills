@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.68 - 2026-12-02
+
+- Upgrade `retro` to evaluate loaded skills and user-level instructions across four balanced improvement directions (missing positive leverage/mental-model anchors, workflow/sequencing improvements, simplification/loosening of over-constraining rules, and genuine rule conflicts/boundaries) rather than defaulting to new prohibitions, and format proposals for external shared skills or instructions as compact, copy-pasteable handoff blocks.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.68`.
+
 ## 0.2.67 - 2026-12-02
 
 - Extend `presentation-architect` Step 1 (`Reader starting state & stakes`) with situational empathy so architecture blueprints account for the real pressures, risks, incentives, and accountability the reader carries.
