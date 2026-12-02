@@ -54,15 +54,17 @@ Derive layout, density, and pacing from the actual medium rather than using one 
 ## Core Design Principles
 
 - **Multi-Resolution Layering & Takeaway Captions:** Build zoomable outputs with a 10-second bottom line, a 1-minute scannable mid-layer, and on-demand depth. Give every chart or table a takeaway title stating what the data shows rather than a generic topic label.
+- **Epistemic & Maturity Calibration:** Match claim strength in Screen-1 bottom lines, assertion headings, and takeaway captions strictly to actual test maturity. Keep preliminary PoC, spike, or narrow-sample results framed as early signals with their concrete scope (e.g., "observed across 4 sample files in this 4-day PoC"), never upgrading them to `verified`, `proven`, `validated`, or `production-ready`, and pair headline findings with what remains unverified.
 - **Data Anchoring & Selective Emphasis:** Anchor raw engineering numbers to concrete scales the audience feels (before/after baselines, multipliers, wait times, calendar months, or risk impact) rather than leaving metrics isolated. Highlight only the single key signal per screen or table (keeping baseline context visually neutral), since highlighting everything highlights nothing.
 - **Progressive Disclosure, Running Examples & Contrasts:** Introduce complex systems as a minimal core loop before layering edge cases. Thread one concrete running example across abstract sections, and use side-by-side contrasts (before/after, option A vs. B) so differences register visually without lengthy explanation.
 - **Cross-Modal Division of Labor:** Match each cognitive job to the carrier that fits its topology: prose for causal chains, compact tables for multi-attribute comparisons, diagrams for flows or boundaries, and cross-modal artifacts (short clips, summary cards, copy-pasteable minimal examples, or interactive views) when static text hits a ceiling.
-- **Objections, Psychological Safety & Author Protection:** When critiquing, ground briefly in what works or the author's design intent first (without empty flattery) to lower defensiveness. Answer the skeptical reader's next question in place, converge diagnostics into a short prioritized list, and flag structural self-traps before delivery (unintended commitments, ownership creep, upward overreach, over-disclosure, or over-promising).
+- **Objections, Psychological Safety & Author Protection:** Keep a peer-to-peer, collaborative stance when reframing premises or critiquing; never talk down, adopt a lecturing consultant tone, or over-explain domain basics to a competent reader. Ground critiques briefly in what works or the author's design intent first (without empty flattery) to lower defensiveness, answer the skeptical reader's next question in place, converge diagnostics into a short prioritized list, and flag structural self-traps before delivery (unintended commitments, ownership creep, upward overreach, over-disclosure, or over-promising).
 
 ## Coding-Agent Failure Modes to Interrupt
 
-Before finalizing any blueprint or draft, check that you have not fallen into these four default habits:
+Before finalizing any blueprint or draft, check that you have not fallen into these default habits:
 1. **Completeness dump:** Pouring every benchmark, caveat, and file path inline instead of layering them behind `<details>` or an appendix.
 2. **Discovery-order replay:** Narrating files in the order you read them rather than reordering by reader priority and cognitive dependency.
 3. **Cold-start re-explanation:** Spending Screen 1 recapping background the primary reader already accepts.
 4. **Upward lane overreach:** Framing PM alignment, governance sign-off, or schedule sizing as action items aimed upward from an IC seat.
+5. **Maturity inflation:** Upgrading a narrow PoC, spike, or sample observation into a `verified`, `proven`, or `production-ready` headline for punchiness.
