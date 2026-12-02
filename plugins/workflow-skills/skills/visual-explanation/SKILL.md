@@ -26,7 +26,7 @@ Use the form that naturally exposes what matters:
 - quantitative comparisons or trends: a chart when it makes the relevant values or pattern easier to see;
 - a dense spatial, interactive, or presentation-oriented concept: a richer diagram or artifact when simpler forms would hide the point.
 
-For quantitative views, label units and scales and make clear whether values come from data, calculations, or an illustrative example. Follow Cleveland & McGill's perceptual hierarchy: prefer position along a common scale (bar, line, dot, or box plots) over angle, area, or color saturation when accurate quantitative comparison matters.
+For quantitative views, label units and scales and make clear whether values come from data, calculations, or an illustrative example. Follow Cleveland & McGill's perceptual hierarchy: prefer position along a common scale (bar, line, dot, or box plots) over angle, area, or color saturation when accurate quantitative comparison matters. Preserve visual proportion fidelity: do not default to `flowchart LR` boxes for every subject, and never draw wildly unequal scopes (such as a ~5% PoC beside ~95% unbuilt product scope) as two equal-sized boxes; use pie or stacked bars for proportions, bar charts for magnitudes, layered stacks for architecture, and forks for branching decisions.
 
 Use several forms only when each reveals a different part of the explanation. Do not turn a simple question into a diagram collection.
 
@@ -36,7 +36,7 @@ Prefer a representation the user can see directly where the conversation is happ
 
 In CLI agents and terminal-oriented VS Code workflows, prefer text-native forms such as trees, arrows, pseudocode, diffs, and tables. They remain visible in the transcript, copy cleanly, and do not require another viewer.
 
-Use Mermaid or another rendered-markup format when the current surface renders it conveniently and the structure benefits from it. Raw diagram source is not an improvement when a clear text sketch would be easier to read.
+Use Mermaid or another rendered-markup format when the current surface renders it conveniently and the structure benefits from it. Raw diagram source is not an improvement when a clear text sketch would be easier to read. When a live preview or screenshot tool is available, inspect complex rendered diagrams before finalizing to catch clipped titles, label collisions, or reversed layouts.
 
 Use HTML, images, or other external artifacts when the user asks for them or when richer rendering materially improves the explanation and the environment can display the result without adding unnecessary friction. If that viewing path is inconvenient or unavailable, use the best text-native representation instead.
 
