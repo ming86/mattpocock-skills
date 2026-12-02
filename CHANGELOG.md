@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.69 - 2026-12-02
+
+- Elevate `Author lane, decision rights & register` in `presentation-architect` into a document-wide register dial (plain engineering headings for IC 1:1 notes vs. formal `Decision Brief` / assertion headings for decks/exec briefs, neutral `"Estimate assumes..."` phrasing over imperative `"Check..."` tasks, and role-matched anticipated audience questions), and add data-shape diagram matching, visual proportion fidelity, and live rendered-preview verification.
+- Strengthen `cognitive-clarity-editor` to preserve load-bearing technical anchors under compression (default shipped baseline, measurement conditions, `Preliminary Estimate` labels, partial-scope bounds) and prefer team-native everyday vocabulary over imported Agile, consultant, or legalistic jargon.
+- Add visual proportion fidelity (never drawing unequal scopes like ~5% PoC vs. ~95% unbuilt product as equal-sized `flowchart LR` boxes) and live rendered-diagram inspection to `visual-explanation`.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.69`.
+
 ## 0.2.68 - 2026-12-02
 
 - Upgrade `retro` to evaluate loaded skills and user-level instructions across four balanced improvement directions (missing positive leverage/mental-model anchors, workflow/sequencing improvements, simplification/loosening of over-constraining rules, and genuine rule conflicts/boundaries) rather than defaulting to new prohibitions, and format proposals for external shared skills or instructions as compact, copy-pasteable handoff blocks.
