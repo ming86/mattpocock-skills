@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.70 - 2026-12-02
+
+- Add a `Context-to-Audience Filter` to `presentation-architect` and `cognitive-clarity-editor` so private author-to-agent calibration notes never leak into audience-facing prose (`"process TBD"`), internal code/widget/color identifiers are filtered for non-debugging audiences, and prior user cuts or diagram splits stay binding during rewrites.
+- Guard against chart-driven fabrication in `presentation-architect` and `visual-explanation` (never inventing percentages or fake decimal midpoints just to feed a pie or bar chart).
+- Calibrate literal rule over-compliance in `cognitive-clarity-editor` and `presentation-architect`: state `Preliminary Estimate` and uncertainty cleanly once at the intro/section/header level rather than nervously repeating `Est.` in every cell or double-hedging, and keep table cells short without cryptic abbreviations or undefined acronyms.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.70`.
+
 ## 0.2.69 - 2026-12-02
 
 - Elevate `Author lane, decision rights & register` in `presentation-architect` into a document-wide register dial (plain engineering headings for IC 1:1 notes vs. formal `Decision Brief` / assertion headings for decks/exec briefs, neutral `"Estimate assumes..."` phrasing over imperative `"Check..."` tasks, and role-matched anticipated audience questions), and add data-shape diagram matching, visual proportion fidelity, and live rendered-preview verification.
