@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.72 - 2026-12-03
+
+- Update `writing-agent-instructions` with zero-skill creative divergence guidance (knowing when unconstrained multi-option generation outperforms a template skill), positive sibling-skill routing over blunt `Do not use` bans, and guards against literal over-compliance and scaffolding leakage (explicit internal-scaffolding framing, common-sense override, and calm natural prose register).
+- Update `creating-agent-skills` to check whether a skill is needed before wrapping open-ended creative divergence, and to match writing style to skill type (concise imperatives for procedural workflows vs. calm natural prose for judgment/editorial skills).
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.72`.
+
 ## 0.2.71 - 2026-12-03
 
 - Rewrite `presentation-architect` (12.5 KB -> 7.0 KB) and `cognitive-clarity-editor` (15.2 KB -> 6.7 KB) in calm, breathing, judgment-first prose inspired by the knowledge-base editorial charter: add an explicit common-sense and human-EQ override, clearly frame lenses as behind-the-scenes internal scaffolding rather than page labels, generalize framing across all listed deliverable types (including release notes and guides), and replace negative routing phrasing with positive routing guidance.
