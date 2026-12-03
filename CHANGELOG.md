@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.73 - 2026-12-04
+
+- Rewrite `creating-agent-skills/SKILL.md` (20.6 KB -> 6.9 KB) for cross-harness use across Codex, Claude Code, GitHub Copilot, and Antigravity while preserving all Codex tooling (`scripts/init_skill.py`, `scripts/generate_openai_yaml.py`, `scripts/quick_validate.py`, `references/openai_yaml.md`, and `agents/openai.yaml`): remove textbook filler and repetitive toy examples, add the three-regime decision check (zero-skill divergence vs. judgment/editorial vs. procedural/local-context), conditional `references/` pointers, real-task extraction, and with-skill vs. no-skill baseline validation.
+- Fix three bugs in `creating-agent-skills/scripts/quick_validate.py`: allow the Agent Skills `compatibility` frontmatter field (max 500 chars), reject empty or whitespace-only `name` and `description` values, and read `SKILL.md` explicitly with `encoding="utf-8"`.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.73`.
+
 ## 0.2.72 - 2026-12-03
 
 - Update `writing-agent-instructions` with zero-skill creative divergence guidance (knowing when unconstrained multi-option generation outperforms a template skill), positive sibling-skill routing over blunt `Do not use` bans, and guards against literal over-compliance and scaffolding leakage (explicit internal-scaffolding framing, common-sense override, and calm natural prose register).
