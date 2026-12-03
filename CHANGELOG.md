@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.71 - 2026-12-03
+
+- Rewrite `presentation-architect` (12.5 KB -> 7.0 KB) and `cognitive-clarity-editor` (15.2 KB -> 6.7 KB) in calm, breathing, judgment-first prose inspired by the knowledge-base editorial charter: add an explicit common-sense and human-EQ override, clearly frame lenses as behind-the-scenes internal scaffolding rather than page labels, generalize framing across all listed deliverable types (including release notes and guides), and replace negative routing phrasing with positive routing guidance.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.71`.
+
 ## 0.2.70 - 2026-12-02
 
 - Add a `Context-to-Audience Filter` to `presentation-architect` and `cognitive-clarity-editor` so private author-to-agent calibration notes never leak into audience-facing prose (`"process TBD"`), internal code/widget/color identifiers are filtered for non-debugging audiences, and prior user cuts or diagram splits stay binding during rewrites.
