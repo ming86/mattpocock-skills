@@ -32,7 +32,7 @@ The context window is a public good. Skills share the context window with everyt
 
 Prefer concise examples over verbose explanations.
 
-Concise does not mean stripping compact foundational anchors (underlying domain mechanics, core tensions, and high-signal conceptual anchors) that activate stronger reasoning. Keep behavioral instruction design in `writing-agent-instructions` rather than duplicating those principles here.
+Concise does not mean stripping compact foundational anchors (underlying domain mechanics, core tensions, and high-signal conceptual anchors) that activate stronger reasoning. Also check whether a skill is needed at all: for open-ended creative or aesthetic divergence where frontier models perform best unconstrained, skip building a template skill unless private context, domain conventions, or recurring default habits require one. Keep behavioral instruction design in `writing-agent-instructions` rather than duplicating those principles here.
 ### Set Appropriate Degrees of Freedom
 
 Match the level of specificity to the task's fragility and variability:
@@ -288,7 +288,7 @@ Added scripts must be tested by actually running them to ensure there are no bug
 If you used `--examples`, delete any placeholder files that are not needed for the skill. Only create resource directories that are actually required.
 #### Update SKILL.md
 
-**Writing Guidelines:** Always use imperative/infinitive form.
+**Writing Guidelines:** Match phrasing to the skill type: use clear imperative steps for procedural workflows, and calm, natural prose for judgment, reasoning, or editorial skills so tone contagion works in your favor.
 ##### Frontmatter
 
 Write the YAML frontmatter with `name` and `description`:

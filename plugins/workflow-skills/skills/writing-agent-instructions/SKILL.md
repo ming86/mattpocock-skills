@@ -2,7 +2,6 @@
 name: writing-agent-instructions
 description: Write, edit, or review reusable instructions that coding agents consume, including AGENTS.md, CLAUDE.md, skill instructions and descriptions, agent definitions, reusable prompts, and referenced instruction files. Use when improving how agent-facing instructions trigger, guide behavior, divide always-loaded from conditional context, avoid duplicate or stale rules, or state completion conditions clearly.
 ---
-
 # Writing Agent Instructions
 
 Write instructions to change agent behavior, not to document everything a human could know.
@@ -17,11 +16,13 @@ Always-loaded instructions have the highest ongoing cost in context and attentio
 
 Treat the project environment as information too. Do not restate facts the agent can cheaply read from source, config, directory layout, or tool output. Only document them when you add a non-obvious convention, rationale, boundary, or shortcut that changes the work, or when repeated lookup would be costly or unreliable.
 
+Know when not to write an instruction at all. For open-ended creative, aesthetic, or exploratory divergence (such as visual design, video concepts, or brainstorming), frontier models often perform best unconstrained with multi-option generation and human selection; instructions earn their place when they supply private or local context the model cannot guess or counter a recurring default habit.
+
 ## Make routing text do real work
 
 Descriptions, pointers, and other routing text determine whether the agent reaches conditional instructions.
 
-State what the material is for and cover the distinct situations that should load it. Prefer one clear trigger for each genuinely different branch over several synonyms for the same case. Put the most discriminating language early enough to guide routing before generic wording dominates.
+State what the material is for and cover the distinct situations that should load it. Prefer one clear trigger for each genuinely different branch over several synonyms for the same case. Put the most discriminating language early enough to guide routing before generic wording dominates. When pointing away from neighboring skills, prefer positive routing guidance (`For X, pair with or switch to skill-B`) over blunt `Do not use` bans so complementary skills can still work together smoothly.
 
 Keep invocation conditions in material that is available before invocation. Do not rely on a skill body or referenced file to explain when it should have been loaded.
 
@@ -40,6 +41,8 @@ Distinguish redundant explanation from foundational anchoring. Redundant explana
 Flat lists of surface rules cap stronger models at checklist compliance and leave them guessing when rules collide. Open instead with concise first-principles foundations: how the domain works, which competing goals govern tradeoffs, and which default failure modes to resist. That lets stronger models derive edge-case judgment cleanly without turning the skill into a long essay or a jargon catalog.
 
 Match the anchor to the kind of skill. Judgment and reasoning skills benefit from a concise foundational anchor (mechanisms, core tension, high-weight domain anchors, and register) followed by high-freedom lenses and targeted guardrails against stubborn model habits. Procedural and local-context skills still belong in concrete coordinates, ordering, and stopping conditions, with a brief upfront rationale so capable models handle unexpected edge cases without breaking hard boundaries.
+
+Guard against literal over-compliance and scaffolding leakage. For judgment, communication, and presentation skills, state clearly that the frameworks are behind-the-scenes internal scaffolding rather than labels to print onto finished output, and include a common-sense override so the model never fabricates data, spams repetitive tags, or sacrifices human judgment just to satisfy a bullet literally. Write the skill itself in the calm, natural register you want the model to echo rather than a dense, semicolon-packed compliance sheet.
 
 ## Keep each behavioral instruction in one primary place
 
