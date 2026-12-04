@@ -6,7 +6,9 @@ disable-model-invocation: true
 
 # Retro
 
-Review a coding session to find concrete ways the agent's working environment, loaded skills, or instructions could support future work better. This is an optional, user-requested retrospective, not a step every task needs.
+When someone runs a session retrospective, two familiar failures happen. Either it reacts to every bump by piling on new prohibitions and checklists that bloat future sessions, or it produces vague "be more careful next time" advice detached from what actually happened.
+
+A good retrospective feels like a pragmatic debrief with a senior teammate: it looks strictly at what happened in the session record, separates genuine recurring friction from one-off noise, and proposes only the few high-leverage tweaks (often simplifying, clarifying, or reordering rather than adding rules) that will make future work smoother. This is an optional, user-requested retrospective, not a step every task needs.
 
 ## Review the session
 
