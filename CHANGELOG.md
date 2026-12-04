@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.75 - 2026-12-04
+
+- Add a concise colleague-style opening to `retro/SKILL.md` framing the two common retrospective failure modes (piling on reactive prohibitions vs. vague advice) and what a pragmatic, high-leverage debrief feels like before evaluating session signals.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.75`.
+
 ## 0.2.74 - 2026-12-04
 
 - Clarify colleague-style opening framing in `writing-agent-instructions` and `creating-agent-skills`: open judgment, editorial, and open-ended skills with one or two short paragraphs establishing what good feels like, common failure modes to resist, and governing tradeoffs before listing guidance, while letting procedural skills move quickly into clear steps after a brief upfront rationale.
