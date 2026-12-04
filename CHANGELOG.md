@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.74 - 2026-12-04
+
+- Clarify colleague-style opening framing in `writing-agent-instructions` and `creating-agent-skills`: open judgment, editorial, and open-ended skills with one or two short paragraphs establishing what good feels like, common failure modes to resist, and governing tradeoffs before listing guidance, while letting procedural skills move quickly into clear steps after a brief upfront rationale.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.74`.
+
 ## 0.2.73 - 2026-12-04
 
 - Rewrite `creating-agent-skills/SKILL.md` (20.6 KB -> 6.9 KB) for cross-harness use across Codex, Claude Code, GitHub Copilot, and Antigravity while preserving all Codex tooling (`scripts/init_skill.py`, `scripts/generate_openai_yaml.py`, `scripts/quick_validate.py`, `references/openai_yaml.md`, and `agents/openai.yaml`): remove textbook filler and repetitive toy examples, add the three-regime decision check (zero-skill divergence vs. judgment/editorial vs. procedural/local-context), conditional `references/` pointers, real-task extraction, and with-skill vs. no-skill baseline validation.
