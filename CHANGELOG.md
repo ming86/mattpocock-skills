@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.76 - 2026-12-06
+
+- Add a stage-appropriate disclosure principle to `cognitive-clarity-editor` (`Separate private working context from reader-facing prose`): for external or first-contact outreach (vendors, contractors, or unfamiliar counterparts), disclose only what is needed for the current step rather than handing over private context, security details, leverage, or price anchors upfront.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.76`.
+
 ## 0.2.75 - 2026-12-04
 
 - Add a concise colleague-style opening to `retro/SKILL.md` framing the two common retrospective failure modes (piling on reactive prohibitions vs. vague advice) and what a pragmatic, high-leverage debrief feels like before evaluating session signals.
