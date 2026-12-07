@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.77 - 2026-12-07
+
+- Distinguish multi-turn everyday messaging from one-turn workplace updates in `cognitive-clarity-editor` (`Adapting to the Medium and Collaborating`): for back-and-forth chats, follow-ups, and nudges, design for easy turn-taking by anticipating how the other person will read and reply, leaving a graceful face-saving off-ramp, and tossing a low-friction ball instead of forcing one-shot completeness.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.77`.
+
 ## 0.2.76 - 2026-12-06
 
 - Add a stage-appropriate disclosure principle to `cognitive-clarity-editor` (`Separate private working context from reader-facing prose`): for external or first-contact outreach (vendors, contractors, or unfamiliar counterparts), disclose only what is needed for the current step rather than handing over private context, security details, leverage, or price anchors upfront.
