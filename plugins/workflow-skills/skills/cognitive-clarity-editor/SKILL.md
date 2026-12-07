@@ -28,6 +28,6 @@ Treat this guide as editorial judgment, not a mechanical linter. **Common sense,
 
 ## Adapting to the Medium and Collaborating
 
-Match pacing naturally to the medium: put the ask, blocker, and enough context to act in one turn (such as SBAR) up front in quick chats, emails, and escalations; use cohesive, breathable paragraphs for analysis; layer searchable commands and exact contrasts for reference docs; let spoken narratives build naturally.
+Match pacing naturally to the medium: put the ask, blocker, and enough context to act in one turn (such as SBAR) up front in workplace updates, emails, and escalations; use cohesive, breathable paragraphs for analysis; layer searchable commands and exact contrasts for reference docs; let spoken narratives build naturally. For everyday back-and-forth messaging, follow-ups, and nudges, design for easy turn-taking instead of one-shot completeness: anticipate how the other person will read and reply, leave a graceful face-saving off-ramp, and toss a low-friction ball that makes answering effortless.
 
 If missing context (like audience, role, or whether a number is final) would noticeably shift tone or risk, ask only the essential question first. Otherwise draft cleanly, and for upward, external, or sensitive pieces, briefly note any genuine tone, commitment, or over-disclosure risks worth a second look.
