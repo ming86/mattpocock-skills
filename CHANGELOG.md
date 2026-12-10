@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.80 - 2026-12-10
+
+- Refine `decide-under-uncertainty` to ground timelines and probabilities in outside-view base rates and strip away anchoring or gain/loss framing from existing quotes or defaults before comparing options.
+- Refine `tdd` (`SKILL.md` and `mocking.md`) to require grounding external stubs, mocks, and fakes in real interface definitions, schemas, or specifications rather than memory, and to flag flaky order-dependent tests caused by shared mutable state or ambient system clocks.
+- Refine `research` to watch for circular reporting (secondary posts repeating the same unverified claim) and narrative fluency when evaluating source support.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.80`.
+
 ## 0.2.79 - 2026-12-10
 
 - Refine `cognitive-clarity-editor` (`Sound like an empathetic, grounded peer`) to preserve natural interpersonal softening when raising sensitive topics or disagreements (such as leading from your own observation or concern and leaving room for unseen context) while avoiding self-deprecation or formulaic `"great idea, but..."` pivots.
