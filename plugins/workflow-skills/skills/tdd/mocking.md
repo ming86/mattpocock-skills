@@ -12,6 +12,8 @@ Common candidates include:
 
 Be cautious about mocking your own classes, modules, or internal collaborators when doing so makes tests mirror the current call graph. Prefer real collaborators or a higher-level observable interface when that remains cheap and gives a more credible behavioral signal.
 
+When you do isolate an external service with a stub, mock, or fake, ground it in real definitions: check the actual interface files, schemas, or official specifications first so field names, payloads, and error semantics match reality rather than memory, and verify against the real integration path whenever the environment allows.
+
 ## Designing for controllable dependencies
 
 When a dependency genuinely needs substitution, make the replacement point easy to control without exposing unnecessary implementation detail.

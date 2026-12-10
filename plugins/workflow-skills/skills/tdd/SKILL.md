@@ -42,6 +42,7 @@ Watch for:
 - tautological assertions that compute the expected result the same way as the implementation;
 - mocks of internal collaborators that bypass the real behavior under test;
 - broad snapshots or fixture construction that obscure the behavioral claim;
+- order-dependent or flaky tests caused by shared mutable state, ambient system clocks, or unisolated external fixtures;
 - test surfaces too narrow to reproduce the actual bug or requirement.
 
 Stop using the TDD loop when another way of checking the remaining work is a better fit. The objective is reliable behavior, not completion of a ritual.
