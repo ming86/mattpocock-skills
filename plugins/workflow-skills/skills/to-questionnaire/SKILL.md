@@ -1,6 +1,6 @@
 ---
 name: to-questionnaire
-description: "Turn needed input from another person or domain expert into a focused questionnaire. Use when progress depends on information, expertise, context, or judgment that the current user and project sources cannot supply reliably."
+description: "Turn needed input from another person, stakeholder, or domain expert into a focused questionnaire. Use when progress depends on information, scope or priority alignment, expertise, context, or judgment that the current user and project sources cannot supply reliably."
 argument-hint: "Who should answer, and what do you need back?"
 disable-model-invocation: true
 ---
@@ -27,7 +27,10 @@ Create questions that target the gap between what the recipient knows and what t
 - Give enough context to answer well without reproducing the entire project history.
 - Explain why a question matters when that is likely to improve the answer.
 - Make uncertainty safe: "I don't know," partial answers, caveats, and confidence levels can be useful input.
-- Present constraints and tradeoffs neutrally so the recipient can answer without being steered toward a preferred result.
+- Match framing to the purpose of the questionnaire: stay neutral for open discovery so the recipient is not steered toward a preferred answer, and for scope or MVP alignment prone to wish-list creep, offer a lean proposed baseline as the first choice alongside a plain, non-defensive open opt-in for additions.
+- Place explicit exclusions up front on their own clear sub-line (for example, a bold `**Skips:**` line) rather than trailing them at the end of a positive sentence, and keep excluded items out of selectable checkboxes so the list does not invite menu-picking.
+- Use relay-safe phrasing anchored on events or artifacts (such as `"At the review..."` or `"Baseline covers..."`) rather than direct `"Will you..."` pronouns when an intermediary may read or forward the questionnaire first.
+- Separate reading from deciding: keep context in a short stem and make each choice brief enough to scan and answer in shorthand (such as `"1a, 2a"`).
 - Use only deadlines, decision roles, and delivery channels already given by the user or current project context.
 
 ## Questionnaire and answers
