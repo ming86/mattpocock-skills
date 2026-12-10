@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.78 - 2026-12-10
+
+- Refine `cognitive-clarity-editor` to anchor lean-scope rationale on decision sequence and realistic sizing rather than upbeat delivery promises, acknowledge why older approvals made sense under their original scope before explaining new requirements, put scope exclusions up front on their own clear line, and verify exact on-screen/help UI labels instead of reusing internal planning shorthand.
+- Refine `presentation-architect` to make interactive decision or question blocks self-contained for readers who skip preambles or paste questions into chat, avoid upfront laundry-list cut disclaimers, and separate clean forwardable scope sheets from private call guides.
+- Refine `to-questionnaire` and `workflow-guide` to cover stakeholder scope and priority alignment, pair open-discovery neutrality with lean baseline framing for alignment prone to wish-list creep, front-load exclusions outside selectable checkboxes, use relay-safe event/artifact phrasing for intermediary readers, and separate short context stems from scannable choices.
+- Refine `visual-explanation` to clarify visible differences, scope limits, and composite views versus secondary settings dialogs in captions when reusing broader or legacy product screenshots.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.78`.
+
 ## 0.2.77 - 2026-12-07
 
 - Distinguish multi-turn everyday messaging from one-turn workplace updates in `cognitive-clarity-editor` (`Adapting to the Medium and Collaborating`): for back-and-forth chats, follow-ups, and nudges, design for easy turn-taking by anticipating how the other person will read and reply, leaving a graceful face-saving off-ramp, and tossing a low-friction ball instead of forcing one-shot completeness.
