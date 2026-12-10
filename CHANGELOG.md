@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.81 - 2026-12-11
+
+- Refine colleague-style opening guidance in `writing-agent-instructions` and `creating-agent-skills` to emphasize context, intent, cause-and-effect, and relevant resources so capable agents can exercise judgment, calling out default failure modes or tradeoffs only where models genuinely drift rather than treating them as a mandatory opening formula.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.81`.
+
 ## 0.2.80 - 2026-12-10
 
 - Refine `decide-under-uncertainty` to ground timelines and probabilities in outside-view base rates and strip away anchoring or gain/loss framing from existing quotes or defaults before comparing options.
