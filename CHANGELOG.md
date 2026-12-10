@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.79 - 2026-12-10
+
+- Refine `cognitive-clarity-editor` (`Sound like an empathetic, grounded peer`) to preserve natural interpersonal softening when raising sensitive topics or disagreements (such as leading from your own observation or concern and leaving room for unseen context) while avoiding self-deprecation or formulaic `"great idea, but..."` pivots.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.79`.
+
 ## 0.2.78 - 2026-12-10
 
 - Refine `cognitive-clarity-editor` to anchor lean-scope rationale on decision sequence and realistic sizing rather than upbeat delivery promises, acknowledge why older approvals made sense under their original scope before explaining new requirements, put scope exclusions up front on their own clear line, and verify exact on-screen/help UI labels instead of reusing internal planning shorthand.
