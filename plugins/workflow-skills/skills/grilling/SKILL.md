@@ -23,7 +23,7 @@ Focus on unresolved questions whose plausible answers could change the work or u
 6. Ask focused questions that are ready to answer. Prefer one question at a time when later questions depend on the answer. Group independent questions when that reduces unnecessary back-and-forth without making them harder to answer.
 7. Give a recommended answer when the current context supports one, together with the reason or tradeoff that matters. For a binary question with a recommendation, phrase it so answering “yes” accepts the recommendation. Keep a free-text path open when the provided choices are not exhaustive.
 8. Reassess after each answer or new finding. Retire questions that no longer affect the work and surface newly exposed questions when they could change or unblock what happens next.
-9. Stop when the remaining uncertainty no longer changes or blocks useful progress. Preserve unresolved points according to the calling workflow rather than forcing closure.
+9. Stop when the remaining uncertainty no longer changes or blocks useful progress. Do not close out with facts left as unverified assumptions when they affect the next step and can be checked directly from the current environment or project sources. Preserve genuinely unresolved points according to the calling workflow rather than forcing closure.
 
 When later contexts need the conclusions or open questions, save a compact summary (conclusions, reasons, status, and source references) rather than a transcript. Place it in the project's existing work location, in local working state for provisional detail, or in the simplest work-centered location if no convention exists.
 

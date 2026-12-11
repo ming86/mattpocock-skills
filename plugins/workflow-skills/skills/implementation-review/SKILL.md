@@ -17,7 +17,7 @@ This is a focused implementation review, not a broader critique of the plan or a
 
 ## 1. Identify the review boundary
 
-Identify the exact change being reviewed: a diff against a commit, branch, tag, merge-base, PR, worktree state, or another explicit bounded surface. Confirm that the boundary resolves and contains the intended changes before drawing conclusions.
+Identify the exact change being reviewed: a diff against a commit, branch, tag, merge-base, PR, worktree state, or another explicit bounded surface. Confirm that the boundary resolves and contains the intended changes before drawing conclusions. When reviewing in-progress worktree changes, include staged edits, unstaged edits, and relevant untracked files rather than only committed diffs.
 
 If the user did not specify a fixed point but the repository makes the intended boundary clear, use it and state what was reviewed. Ask only when meaningfully different boundaries remain plausible.
 

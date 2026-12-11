@@ -54,7 +54,7 @@ Publish tickets to the project's existing tracker, planning document, or task lo
 
 - **Local state:** Keep tickets only in the tracker when it already stores work units and dependencies; reserve local working state for provisional detail the shared record cannot hold.
 - **Dependencies:** Use native blocking links when supported; otherwise list prerequisites in `Blocked by`.
-- **Hierarchy:** When splitting an existing issue, attach native parent-child links per project convention (or add a concise source reference in `Context` when unavailable).
+- **Hierarchy:** When splitting an existing issue, attach native parent-child links per project convention (or include the parent's title and reference in `Context` when unavailable so the ticket shows what it belongs to without opening a link).
 
 Each ticket should contain:
 

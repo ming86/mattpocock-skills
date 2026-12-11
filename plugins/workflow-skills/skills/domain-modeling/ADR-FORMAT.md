@@ -18,9 +18,13 @@ An ADR can be a single paragraph. Its value is recording the decision and why it
 
 Only include these when they add genuine value. Most ADRs won't need them.
 
-- **Status** frontmatter (`proposed | accepted | deprecated | superseded by ADR-NNNN`): useful when decisions are revisited
+- **Status** frontmatter (`proposed | accepted | deprecated | superseded by ADR-NNNN`): only when the project explicitly tracks ADR status, since status fields easily go stale as code evolves
 - **Considered Options**: only when the rejected alternatives are worth remembering
 - **Consequences**: only when non-obvious downstream effects need to be called out
+
+## When a decision changes
+
+The code stays the source of truth for *what* the system does; an ADR records *why*. When a decision changes, write a new ADR for the new choice and list the dropped approach in **Considered Options** (why it was adopted and why it was replaced). If the project does not keep superseded ADRs, delete the old ADR and let version control preserve its history; otherwise update its status according to project convention.
 
 ## Numbering
 

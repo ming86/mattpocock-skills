@@ -22,7 +22,7 @@ Create a compact handoff for the next context. Carry only the live information t
    - document, data, or repository references needed to resume efficiently.
 4. **Keep the handoff compact.** Preserve conclusions, current status, why important choices were made, and useful references rather than the conversation transcript. Do not repeat requirements, design decisions, issue bodies, diffs, or research that already live elsewhere and remain current.
 5. **Put it somewhere the receiver can read.** Reuse an existing work-centered location or put it where the project normally keeps ongoing work when appropriate. A local or temporary file is suitable when the handoff is intentionally short-lived or provisional.
-6. **Treat the handoff as transition state.** Its live status can become stale as soon as the next context resumes work. After it is used, move any information that still matters into the project's normal work state and retire, replace, or update the handoff when leaving it in place would mislead a later context. Do not create a cleanup protocol when the handoff is already temporary or its lifecycle is obvious.
+6. **Treat the handoff as transition state.** Date the handoff at the top and tell the next context that live state may have moved on, so it verifies current files, branches, PRs, issues, or external status before acting. Its live status can become stale as soon as the next context resumes work. After it is used, move any information that still matters into the project's normal work state and retire, replace, or update the handoff when leaving it in place would mislead a later context. Do not create a cleanup protocol when the handoff is already temporary or its lifecycle is obvious.
 7. **Redact sensitive material.** Do not copy credentials, API keys, passwords, private tokens, or unnecessary personal information into the handoff. Reference secure sources where appropriate instead.
 8. **Point forward.** Mention next work, procedures, or skills when they would help the receiver resume. Distinguish the next steps the current work already calls for from optional suggestions.
 
@@ -32,6 +32,8 @@ Use only the sections that carry useful transition state.
 
 ```markdown
 # Handoff: <work>
+
+Written: <date and time>. Verify live state (files, branches, PRs, issues, or external status) before acting.
 
 ## Continue with
 
