@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.82 - 2026-12-11
+
+- Selectively adapt recent upstream refinements across `domain-modeling` (ADR handling when decisions change, bolding related terms in `CONTEXT.md` definitions), `handoff` (date stamp and live-state verification prompt), `implement` (read relevant parent spec/design sections alongside referenced tickets), `implementation-review` (include staged, unstaged, and untracked files for worktree reviews), `grilling` (avoid closing with checkable decision-affecting facts left as unverified assumptions), and `to-tickets` (include parent issue title alongside reference in `Context`).
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.82`.
+
 ## 0.2.81 - 2026-12-11
 
 - Refine colleague-style opening guidance in `writing-agent-instructions` and `creating-agent-skills` to emphasize context, intent, cause-and-effect, and relevant resources so capable agents can exercise judgment, calling out default failure modes or tradeoffs only where models genuinely drift rather than treating them as a mandatory opening formula.
