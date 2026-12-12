@@ -24,7 +24,7 @@ Descriptions, pointers, and other routing text determine whether the agent reach
 
 State what the material is for and cover the distinct situations that should load it. Prefer one clear trigger for each genuinely different branch over several synonyms for the same case. Put the most discriminating language early enough to guide routing before generic wording dominates. When pointing away from neighboring skills, prefer positive routing guidance (`For X, pair with or switch to skill-B`) over blunt `Do not use` bans so complementary skills can still work together smoothly.
 
-Keep peer options in a neutral, parallel register. When an instruction presents a menu of models, tools, or approaches, describe each option with comparable capability-fit criteria, objective tradeoffs, and neutral operational requirements (such as providing verbatim copy or requiring file/line citations). Avoid stacking asymmetric warnings, flaw labels, or implied sequential-failure gates (`strictly`, `only when X struggles`) onto one option while giving another an unqualified halo (`safest`, `lowest error`): risk-averse agents treat emotional asymmetry as an implicit ban and drift away from objective routing.
+Match wording weight to actual preference. Agents read warning density and praise as routing signals: stacking caveats on one option while giving another an unqualified halo acts like an implicit ban. Describe true peers with parallel, neutral fit criteria; if one option is genuinely the default, state that priority directly instead of steering through loaded labels.
 
 Keep invocation conditions in material that is available before invocation. Do not rely on a skill body or referenced file to explain when it should have been loaded.
 
