@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.83 - 2026-12-12
+
+- Add neutral, parallel-register guidance for peer options in `writing-agent-instructions` (`Make routing text do real work`): describe competing models, tools, or approaches with comparable capability-fit criteria, objective tradeoffs, and neutral operational requirements rather than stacking asymmetric warnings or unqualified halos that cause risk-averse agents to avoid valid options.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.83`.
+
 ## 0.2.82 - 2026-12-11
 
 - Selectively adapt recent upstream refinements across `domain-modeling` (ADR handling when decisions change, bolding related terms in `CONTEXT.md` definitions), `handoff` (date stamp and live-state verification prompt), `implement` (read relevant parent spec/design sections alongside referenced tickets), `implementation-review` (include staged, unstaged, and untracked files for worktree reviews), `grilling` (avoid closing with checkable decision-affecting facts left as unverified assumptions), and `to-tickets` (include parent issue title alongside reference in `Context`).
