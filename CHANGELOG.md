@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.84 - 2026-12-13
+
+- Generalize wording-weight routing guidance in `writing-agent-instructions` (`Make routing text do real work`): match emphasis and warning density to actual preference, use parallel neutral fit criteria for true peer options, and state genuine defaults directly instead of steering through loaded labels.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.84`.
+
 ## 0.2.83 - 2026-12-12
 
 - Add neutral, parallel-register guidance for peer options in `writing-agent-instructions` (`Make routing text do real work`): describe competing models, tools, or approaches with comparable capability-fit criteria, objective tradeoffs, and neutral operational requirements rather than stacking asymmetric warnings or unqualified halos that cause risk-averse agents to avoid valid options.
