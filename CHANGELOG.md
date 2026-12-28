@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.85 - 2026-12-28
+
+- Replace repetitive AI phrasing (`load-bearing`, `The governing tension is ...`, `quietly`) with direct, plain diction across `cognitive-clarity-editor`, `decide-under-uncertainty`, `reason-from-first-principles`, `research`, `visual-explanation`, and `simplify-by-ablation`.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.85`.
+
 ## 0.2.84 - 2026-12-13
 
 - Generalize wording-weight routing guidance in `writing-agent-instructions` (`Make routing text do real work`): match emphasis and warning density to actual preference, use parallel neutral fit criteria for true peer options, and state genuine defaults directly instead of steering through loaded labels.
