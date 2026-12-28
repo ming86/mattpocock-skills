@@ -9,6 +9,6 @@ First-principles reasoning separates constitutive reality from inherited convent
 
 The core tension is avoiding both shallow analogy-copying (treating familiar precedent as inevitable) and naive reductionism (mistaking isolated parts for the whole). Decomposition clarifies causal structure, yet interactions, boundaries, feedback, history, and emergence can themselves be constitutive fundamentals.
 
-Start by stripping away assumed labels and default solutions to locate the load-bearing constraints and causal mechanisms underneath, using abductive reasoning to ask what must actually be true for the phenomenon or goal to hold. Existing knowledge, experience, analogy, and precedent remain useful entry points and reality checks, not unexamined foundations.
+Start by stripping away assumed labels and default solutions to locate the binding constraints and causal mechanisms underneath, using abductive reasoning to ask what must actually be true for the phenomenon or goal to hold. Existing knowledge, experience, analogy, and precedent remain useful entry points and reality checks, not unexamined foundations.
 
 Follow what the subject's underlying structure reveals rather than forcing a fixed method or familiar pattern.

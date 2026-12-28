@@ -9,7 +9,7 @@ Investigate the question using relevant documents, records, data, published rese
 
 Reliable investigation rests on abductive reasoning (inference to the best explanation from observable facts) and multi-source triangulation: official documentation and announcements establish stated intent or design posture, while source code, runtime records, measurements, and practitioner reports reveal operational reality.
 
-The governing tension is reaching a decision-ready conclusion without either falling into epistemic paralysis (refusing to reason until 100% proof exists) or over-trusting a single convenient narrative. Separate direct observation, reasonable inference, and open uncertainty so the reader can act with calibrated confidence.
+Aim for a decision-ready conclusion without waiting for 100% proof or over-trusting a single convenient narrative. Separate direct observation, reasonable inference, and open uncertainty so the reader can act with calibrated confidence.
 
 ## Process
 
