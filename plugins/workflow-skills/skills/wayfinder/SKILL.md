@@ -87,7 +87,7 @@ For each selected open question:
 
 1. Load the map and only the detailed context relevant to that question.
 2. Resolve it using repository sources, research, a prototype, or by asking the user as appropriate.
-3. Record the result as a finding, explicit decision, working assumption, or unresolved issue. Keep the source or observation with a finding when later work needs to know how the conclusion was reached.
+3. Record the result as a finding, explicit decision, working assumption, or unresolved issue. Keep the source or observation with a finding when later work needs to know how the conclusion was reached. Keep research findings distinct from user decisions: when a finding surfaces tradeoffs or choices, bring them to the user rather than recording the finding as a settled decision.
 4. Update dependencies and retire questions invalidated by the new result.
 5. Turn newly clear uncertainty into a work unit when it belongs to the current direction. If resolving it would introduce additional project work that is not yet part of the current direction, keep that addition visible as a proposal instead of promoting it into a current work unit.
-6. Reassess whether the destination is clear enough to leave Wayfinder. Do not keep mapping once the remaining route can be captured more simply as a spec, plan, or tickets.
+6. Reassess whether the destination is clear enough to leave Wayfinder. Before concluding the map is done, check `Not yet clear enough to decide` and either turn remaining items into concrete questions or confirm with the user that they are out of scope. Do not keep mapping once the remaining route can be captured more simply as a spec, plan, or tickets.

@@ -41,6 +41,7 @@ Watch for:
 - implementation-coupled tests that break on harmless refactors;
 - tautological assertions that compute the expected result the same way as the implementation;
 - mocks of internal collaborators that bypass the real behavior under test;
+- boundary mocks that drift from reality by returning or raising values the real dependency never would (ground them in actual schemas, types, docs, or recorded responses);
 - broad snapshots or fixture construction that obscure the behavioral claim;
 - order-dependent or flaky tests caused by shared mutable state, ambient system clocks, or unisolated external fixtures;
 - test surfaces too narrow to reproduce the actual bug or requirement.

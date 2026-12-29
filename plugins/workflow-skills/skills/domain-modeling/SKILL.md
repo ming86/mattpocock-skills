@@ -23,7 +23,7 @@ When current discussion conflicts with existing terminology or behavior, point o
 
 ### Sharpen fuzzy concepts
 
-When an overloaded term hides meaningfully different concepts, propose clearer names or definitions and test them against concrete scenarios. Use distinctions that materially change interpretation, responsibilities, decisions, requirements, or behavior.
+When an overloaded term hides meaningfully different concepts, propose clearer names or definitions and test them against concrete scenarios. Use distinctions that materially change interpretation, responsibilities, decisions, requirements, or behavior. When a generic noun (such as action, event, status, or type) would mean two different things within the same context, qualify it with the concept that owns it (for example, `Message Action` rather than `Action`); leave it bare across separate contexts where the context already makes the meaning clear.
 
 ### Probe relationships and invariants
 
