@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.86 - 2026-12-29
+
+- Cherry-pick selective upstream guardrails adapted to this repository's conventions:
+  - `domain-modeling`: qualify generic nouns (such as action, event, status, or type) with their owning concept when overloaded within the same context, leaving them bare across distinct contexts.
+  - `tdd`: call out boundary mock drift directly in `SKILL.md` alongside internal-collaborator mocks.
+  - `wayfinder`: keep research findings distinct from user decisions, and check `Not yet clear enough to decide` before concluding a map is done.
+  - `research`: cite only URLs, files, or records actually opened or inspected in the current session.
+- Synchronize all plugin and marketplace manifests and `README.md` at version `0.2.86`.
+
 ## 0.2.85 - 2026-12-28
 
 - Replace repetitive AI phrasing (`load-bearing`, `The governing tension is ...`, `quietly`) with direct, plain diction across `cognitive-clarity-editor`, `decide-under-uncertainty`, `reason-from-first-principles`, `research`, `visual-explanation`, and `simplify-by-ablation`.
